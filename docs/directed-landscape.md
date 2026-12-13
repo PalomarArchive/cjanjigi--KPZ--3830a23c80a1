@@ -2,7 +2,18 @@
 
 Duncan Dauvergne, Janosch Ortmann, and Bálint Virág, *The directed landscape*, Acta Mathematica 229 (2022), 201–285. The core target is Definition 10.1 and Theorem 10.9. Construct a continuous random field on ordered time pairs whose disjoint time slabs are independent, whose fixed-slab laws are scaled Airy sheets, and whose values compose by an attained spatial maximum simultaneously over all strictly ordered triples of times. Theorem 10.9 asserts that this law exists and is unique. [Paper](https://arxiv.org/abs/1812.00309v7)
 
+[Paper coverage](coverage/directed-landscape.md) · [Dependency map](coverage/directed-landscape-dependencies.md) · [Work index](directed-landscape-index.md) · [Continuation in another checkout](continuation.md)
+
 **The construction is incomplete.** The Brownian approximation yields a subsequential law with composition and slab independence. The uniqueness argument requires prescribed adjacent dyadic slab laws. Identification of these laws with scaled Airy sheets remains open.
+
+The attained composition conclusion is
+```math
+\mathcal L(x,r;y,t)
+  = \max_{z\in\mathbb R}\{\mathcal L(x,r;z,s)+\mathcal L(z,s;y,t)\},
+  \qquad r<s<t.
+```
+
+The Lean uniqueness result asserts equality of two laws on continuous fields under matching adjacent dyadic slab laws, independence along each dyadic partition, and attained composition. The metric-composition theorem supplies the latter two inputs for the Brownian subsequential law. The fixed-rank coalescence theorem concerns equal-spacing bridge endpoints tending to a common point at each end and weak convergence on continuous path space. Identifying the Airy edge requires an additional large-rank limit.
 
 ## Where to start in Lean
 

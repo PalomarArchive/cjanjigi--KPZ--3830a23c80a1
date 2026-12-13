@@ -4,8 +4,19 @@ This repository shares an AI-assisted Lean 4 development snapshot for researcher
 
 **The formalizations are partial.** The snapshot includes unfinished theorem statements with `sorry`. A successful build can include them. Before reusing a result, check its exact assumptions and run `#print axioms` on the declaration. A dependency on `sorryAx` marks an unfinished proof.
 
-- [The directed landscape](docs/directed-landscape.md) explains which parts of Dauvergne–Ortmann–Virág are available, what remains, and where to resume.
-- [Paper and library status](docs/status.md) describes coverage across the other campaigns and links to the inventory of unfinished frozen statements.
+## Paper catalogue
+
+| Paper | Main results in the Lean snapshot |
+| --- | --- |
+| [The directed landscape](docs/directed-landscape.md)<br>Duncan Dauvergne, Janosch Ortmann, and Bálint Virág | Brownian last passage and bridge laws, subsequential composition and slab independence, and conditional uniqueness. The Airy-sheet marginal identification remains open. |
+| [The Green’s function of the parabolic Anderson model and the continuum directed polymer](docs/guides/greens-cdrp.md)<br>Tom Alberts, Christopher Janjigian, Firas Rassoul-Agha, and Timo Seppäläinen | Regular normalized Green field, initial-measure evolution, continuous polymer laws, and strict total positivity. |
+| [Ergodicity and synchronization of the Kardar–Parisi–Zhang equation](docs/guides/kpz-ergodicity.md)<br>Christopher Janjigian, Firas Rassoul-Agha, and Timo Seppäläinen | Expanding-box Green shape, fixed-slope point-limit implications, and scalar Brownian total ergodicity. Original-noise Busemann existence, classification, and simultaneous synchronization remain in progress. The guide follows the 12 May 2026 resubmission. |
+| [Jointly invariant measures for the Kardar–Parisi–Zhang equation](docs/guides/kpz-horizon.md)<br>Sean Groathouse, Firas Rassoul-Agha, Timo Seppäläinen, and Evan Sorensen | Finite-projection SHE invariance, two-drift difference laws, and the high-temperature limit. The dense-jumps and full joint classification claims remain open. |
+| [Integration by parts and invariant measure for KPZ](docs/guides/brownian-invariance.md)<br>Yu Gu and Jeremy Quastel | Brownian-with-drift invariance in pinned height form, including future-noise and restart companion results. |
+| [Sufficient statistics and extreme points](docs/guides/dynkin.md)<br>E. B. Dynkin | H-sufficient decomposition, extremal Gibbs states, and stationary Markov decomposition in discrete and regular real-time settings. |
+| [Viscous shock fluctuations in KPZ](docs/guides/kpz-shocks.md)<br>Alexander Dunlap and Evan Sorensen | Source coverage and dependency plan. The Lean snapshot supplies prerequisite results from the other papers. |
+
+[Coverage key and validation](docs/status.md) · [Notation](docs/notation.md) · [Paper dependencies](docs/dependencies.md) · [Continuation guide](docs/continuation.md) · [Unfinished frozen statements](docs/open-statements.md)
 
 ## Build and inspect
 
