@@ -2,7 +2,7 @@
 
 Yu Gu and Jeremy Quastel. [arXiv:2409.08465v2](https://arxiv.org/html/2409.08465v2)
 
-[Paper coverage](../coverage/brownian-invariance.md) · [Frozen declarations](../coverage/brownian-invariance-declarations.md) · [Notation](../notation.md)
+[Interactive map](../paper-map.html?paper=brownian-invariance) · [Paper coverage](../coverage/brownian-invariance.md) · [Frozen declarations](../coverage/brownian-invariance-declarations.md) · [Notation](../notation.md)
 
 ## Main theorem
 

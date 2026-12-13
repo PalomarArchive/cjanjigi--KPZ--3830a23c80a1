@@ -1,0 +1,1138 @@
+{
+  "slug": "greens-cdrp",
+  "title": "The Green’s function of the parabolic Anderson model and the continuum directed polymer",
+  "authors": [
+    "Tom Alberts",
+    "Christopher Janjigian",
+    "Firas Rassoul-Agha",
+    "Timo Seppäläinen"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/greens-cdrp.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/greens-cdrp.md",
+  "clusters": [
+    {
+      "id": "section-2",
+      "title": "Setting and results",
+      "members": [
+        "theorem-2.1",
+        "proposition-2.2",
+        "corollary-2.3",
+        "remark-2.4",
+        "theorem-2.5",
+        "remark-2.6",
+        "remark-2.7",
+        "theorem-2.8",
+        "corollary-2.9",
+        "remark-2.10",
+        "remark-2.11",
+        "proposition-2.12",
+        "theorem-2.13",
+        "theorem-2.14",
+        "theorem-2.15",
+        "theorem-2.16",
+        "proposition-2.17"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Green-field estimates",
+      "members": [
+        "lemma-3.1",
+        "lemma-3.2",
+        "remark-3.3",
+        "lemma-3.4",
+        "lemma-3.5",
+        "lemma-3.6",
+        "proposition-3.7",
+        "proposition-3.8",
+        "lemma-3.9",
+        "corollary-3.10",
+        "remark-3.11",
+        "lemma-3.12"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Polymer construction",
+      "members": [
+        "lemma-4.1",
+        "lemma-4.2",
+        "lemma-4.3",
+        "remark-4.4"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Regularity and strict positivity",
+      "members": [
+        "proposition-5.1",
+        "proposition-5.2"
+      ]
+    },
+    {
+      "id": "section-A",
+      "title": "Appendix A",
+      "members": [
+        "theorem-a.1",
+        "theorem-a.2",
+        "lemma-a.3",
+        "theorem-a.4",
+        "lemma-a.5"
+      ]
+    },
+    {
+      "id": "section-B",
+      "title": "Appendix B",
+      "members": [
+        "theorem-b.1"
+      ]
+    },
+    {
+      "id": "section-C",
+      "title": "Appendix C",
+      "members": [
+        "lemma-c.1",
+        "lemma-c.2",
+        "lemma-c.3",
+        "lemma-c.4",
+        "lemma-c.5",
+        "corollary-c.6",
+        "lemma-c.7",
+        "lemma-c.8",
+        "lemma-c.9",
+        "proposition-c.10"
+      ]
+    },
+    {
+      "id": "section-D",
+      "title": "Appendix D",
+      "members": [
+        "lemma-d.1",
+        "lemma-d.2"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-2.1",
+      "label": "Theorem 2.1",
+      "title": "The regular normalized Green field",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.exists_regular_normalizedGreenField",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Setting/ExistsRegularNormalizedGreenField.lean#L26"
+          },
+          {
+            "label": "GreensCDRP.greenFunction_mild_characterization",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Setting/GreenFunctionMildCharacterization.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-2.2",
+      "label": "Proposition 2.2",
+      "title": "Noise covariance",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.greenFunction_and_normalizedGreen_scaling_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/GreenFunctionAndNormalizedGreenScalingCovariance.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.greenFunction_and_normalizedGreen_negation_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/GreenFunctionAndNormalizedGreenNegationCovariance.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.greenFunction_and_normalizedGreen_reflection_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/GreenFunctionAndNormalizedGreenReflectionCovariance.lean#L19"
+          },
+          {
+            "label": "GreensCDRP.greenFunction_and_normalizedGreen_shear_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/GreenFunctionAndNormalizedGreenShearCovariance.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.greenFunction_and_normalizedGreen_shift_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/GreenFunctionAndNormalizedGreenShiftCovariance.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.3",
+      "label": "Corollary 2.3",
+      "title": "Shear and stationarity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.normalizedGreenField_terminal_shift_of_shear",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/NormalizedGreenFieldTerminalShiftOfShear.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_terminal_path_stationary_of_shears",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Symmetry/NormalizedGreenFieldTerminalPathStationaryOfShears.lean#L19"
+          },
+          {
+            "label": "GreensCDRP.IsStationaryPath",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Assumptions/IsStationaryPath.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.4",
+      "label": "Remark 2.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.dirac_endpoints_mem_icmm",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Setting/DiracEndpointsMemIcmm.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.5",
+      "label": "Theorem 2.5",
+      "title": "Admissible initial conditions",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.superposition_initial_conditions_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/Combined.lean#L34"
+          },
+          {
+            "label": "GreensCDRP.measureToMeasurePartitionFunction_eq_top_of_gaussian_threshold",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/MeasureToMeasurePartitionFunctionEqTopOfGaussianThreshold.lean#L21"
+          },
+          {
+            "label": "GreensCDRP.measureToMeasurePartitionFunction_pos_lt_top",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/MeasureToMeasurePartitionFunctionPosLtTop.lean#L21"
+          },
+          {
+            "label": "GreensCDRP.superposition_cicm_initial_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/FunctionInitial.lean#L24"
+          },
+          {
+            "label": "GreensCDRP.superposition_holder_lt_top",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/Holder.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.6",
+      "label": "Remark 2.6",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Literature comparison",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-2.7",
+      "label": "Remark 2.7",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Literature comparison",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-2.8",
+      "label": "Theorem 2.8",
+      "title": "Joint solution continuity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.superposition_joint_continuous_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Convergence/JointContinuity.lean#L29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.9",
+      "label": "Corollary 2.9",
+      "title": "Continuity of the KPZ height",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.kpz_height_continuous_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KPZ/HeightContinuity.lean#L25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.10",
+      "label": "Remark 2.10",
+      "title": "Whole-field uniqueness",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Whole-field uniqueness correspondence not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-2.11",
+      "label": "Remark 2.11",
+      "title": "Feller continuity",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Feller correspondence not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.12",
+      "label": "Proposition 2.12",
+      "title": "Conservation of asymptotic slopes",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.kpz_height_preserves_asymptotic_slopes_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KPZ/KpzHeightPreservesAsymptoticSlopesAe.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.13",
+      "label": "Theorem 2.13",
+      "title": "Point-to-point polymer laws",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.existsUnique_p2pPolymer_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2PExistsUnique.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.isP2PPolymer_holder_endpoints_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2PHolderEndpoints.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.p2pPolymer_condExp_segment_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2PMarkov.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.continuous_p2pPolymer_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2PContinuity.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.existsUnique_continuousPathLaw_of_increment_moment_bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/PathLaw/ExistsUniqueContinuousPathLawOfIncrementMomentBound.lean#L34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.14",
+      "label": "Theorem 2.14",
+      "title": "Measure-to-measure polymer laws",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.existsUnique_m2mPolymer_with_finiteDimLaw_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MExistsUniqueWithFiniteDimLaw.lean#L37"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_holder_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MHolder.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_dirac_endpoints_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MDiracEndpoints.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_condExp_segment_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MMarkov.lean#L36"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_totalVariation_div_two_le_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2mPolymerTotalVariationDivTwoLeAe.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.15",
+      "label": "Theorem 2.15",
+      "title": "Polymer-law regularity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.continuous_m2mPolymer_dirac_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MDiracContinuity.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_totalVariation_tendsto_of_icm_tendsto_of_formalTV_tendstoVaguely_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2mPolymerTotalVariationTendstoOfIcmTendstoOfFormalTVTendstoVaguelyAe.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.continuous_m2mPolymer_integral_eval_interior_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MInteriorContinuity.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.continuous_m2mPolymer_integral_eval_boundary_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MBoundaryContinuity.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.16",
+      "label": "Theorem 2.16",
+      "title": "Strict total positivity",
+      "coverage": {
+        "status": "certified",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.greenFunction_strict_total_positivity_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/StrictTotalPositivity.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.greenDeterminant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/GreenDeterminant.lean#L15"
+          },
+          {
+            "label": "GreensCDRP.HasStrictlyTotallyPositiveGreenFunction",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/HasStrictlyTotallyPositiveGreenFunction.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-2.17",
+      "label": "Proposition 2.17",
+      "title": "Stochastic monotonicity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.polymer_stochastic_monotonicity_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/StochasticMonotonicity.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.1",
+      "label": "Lemma 3.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_shift_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/CovShift.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.chaos_time_reflection_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/CovTimeReflection.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.chaos_space_reflection_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/CovSpaceReflection.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.chaos_shear_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/CovShear.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.chaos_scaling_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/ChaosScalingCovariance.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.2",
+      "label": "Lemma 3.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_moment_bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/MomentBound.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.3",
+      "label": "Remark 3.3",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.4",
+      "label": "Lemma 3.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_spatial_increment_moment_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/SpatialMoment.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.5",
+      "label": "Lemma 3.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_inverse_temperature_increment_moment_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/ChaosInverseTemperatureIncrementMomentLe.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.6",
+      "label": "Lemma 3.6",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_time_increment_moment_le_min_gap_lt_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/ChaosTimeIncrementMomentLeMinGapLtOne.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.chaos_time_increment_moment_le_min_gap_le_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/ChaosTimeIncrementMomentLeMinGapLeOne.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.7",
+      "label": "Proposition 3.7",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.chaos_endpoint_increment_moment_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Chaos/EndpointMoment.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.8",
+      "label": "Proposition 3.8",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.normalizedGreenField_holder_moment_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldHolderMomentLe.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_holder_moment_le_fixed_inverse_temperature",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldHolderMomentLeFixedInverseTemperature.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_holder_moment_le_fixed_inverse_temperature_of_pos_time_gap",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldHolderMomentLeFixedInverseTemperatureOfPosTimeGap.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_holder_moment_le_of_pos_time_gap",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldHolderMomentLeOfPosTimeGap.lean#L20"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_inv_holder_moment_le_of_raised_order",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldInvHolderMomentLeOfRaisedOrder.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.9",
+      "label": "Lemma 3.9",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "corollary-3.10",
+      "label": "Corollary 3.10",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.normalizedGreenField_growth_and_holder_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldGrowthAndHolderAe.lean#L21"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_sup_and_reciprocal_sup_moments_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldSupAndReciprocalSupMomentsLe.lean#L19"
+          },
+          {
+            "label": "GreensCDRP.normalizedGreenField_subpolynomial_bounds_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Field/NormalizedGreenFieldSubpolynomialBoundsAe.lean#L34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.11",
+      "label": "Remark 3.11",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.normalizedGreenField_quartic_bounds_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/NormalizedGreenFieldQuarticBoundsAe.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.12",
+      "label": "Lemma 3.12",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.greenFunction_chapman_kolmogorov",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/InitialConditions/GreenFunctionChapmanKolmogorov.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.1",
+      "label": "Lemma 4.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.brownianBridgeLaw_endpoints_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/Brownian/BrownianBridgeLawEndpointsAe.lean#L17"
+          },
+          {
+            "label": "PathLaws.map_centeredPath_brownianBridgeLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/Brownian/CenteredBridgeLaw.lean#L18"
+          },
+          {
+            "label": "GreensCDRP.existsUnique_brownian_coordinate_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/PathLaw/ExistsUniqueBrownianCoordinateLaw.lean#L34"
+          },
+          {
+            "label": "GreensCDRP.isP2PPolymer_brownianBridgeLaw_zero_inverse_temperature",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Bridge/IsP2PPolymerBrownianBridgeLawZeroInverseTemperature.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.brownianBridgeFiniteDim_map_increment_eq_gaussianReal",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Bridge/BrownianBridgeFiniteDimMapIncrementEqGaussianReal.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.2",
+      "label": "Lemma 4.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.p2pFiniteDim_rnDeriv_bounds_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2PFiniteDimRNBounds.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.3",
+      "label": "Lemma 4.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.p2pPolymer_lintegral_pathHolderSeminorm_le_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2pPolymerLintegralPathHolderSeminormLeAe.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.p2pPolymer_lintegral_pathHolderSeminorm_centeredPath_le_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/P2pPolymerLintegralPathHolderSeminormCenteredPathLeAe.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-4.4",
+      "label": "Remark 4.4",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-5.1",
+      "label": "Proposition 5.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.measureToMeasurePartitionFunction_tendsto_of_tendstoVaguely",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Convergence/MeasureToMeasurePartitionFunctionTendstoOfTendstoVaguely.lean#L22"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_tendsto_of_tendstoVaguely_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MWeakConvergence.lean#L35"
+          },
+          {
+            "label": "GreensCDRP.m2mPolymer_totalVariation_tendsto_of_formalTV_tendstoVaguely_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Polymer/M2MTotalVariationVagueConvergence.lean#L35"
+          },
+          {
+            "label": "PathLaws.isTightMeasureSet_continuousMap_Icc_iff",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/Convergence/Tightness.lean#L25"
+          },
+          {
+            "label": "PathLaws.tendsto_of_isTightMeasureSet_of_tendsto_finset_marginals",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/Convergence/TendstoOfIsTightMeasureSetOfTendstoFinsetMarginals.lean#L25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-5.2",
+      "label": "Proposition 5.2",
+      "title": "Karlin–McGregor and strict total positivity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.karlin_mcgregor_and_strict_total_positivity_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/KarlinMcgregorAndStrictTotalPositivityAe.lean#L24"
+          },
+          {
+            "label": "GreensCDRP.IsCoordinatewiseOrdered",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/IsCoordinatewiseOrdered.lean#L11"
+          },
+          {
+            "label": "GreensCDRP.kmgIndependentLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/KmgIndependentLaw.lean#L15"
+          },
+          {
+            "label": "GreensCDRP.kmgCollisionTimes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/KmgCollisionTimes.lean#L15"
+          },
+          {
+            "label": "GreensCDRP.kmgFirstCollisionTime",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/KMG/KmgFirstCollisionTime.lean#L14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-a.1",
+      "label": "Theorem A.1",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Out of scope in this campaign",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-a.2",
+      "label": "Theorem A.2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-a.3",
+      "label": "Lemma A.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.exists_continuous_mild_greenFunction",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/ExistsContinuousMildGreenFunction.lean#L23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-a.4",
+      "label": "Theorem A.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.superposition_isMildSolution_and_ae_continuousOn_Ici_of_exponentially_bounded_initial_moments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/SuperpositionIsMildSolutionAndAeContinuousOnIciOfExponentiallyBoundedInitialMoments.lean#L29"
+          },
+          {
+            "label": "GreensCDRP.HasExponentiallyBoundedInitialMoments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/HasExponentiallyBoundedInitialMoments.lean#L16"
+          },
+          {
+            "label": "GreensCDRP.initialDensityMeasure",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/InitialDensityMeasure.lean#L16"
+          },
+          {
+            "label": "GreensCDRP.IsSuperpositionProcess",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/IsSuperpositionProcess.lean#L15"
+          },
+          {
+            "label": "GreensCDRP.HasContinuousPathOn",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/HasContinuousPathOn.lean#L12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-a.5",
+      "label": "Lemma A.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.superposition_isMildSolution_of_mem_icm",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/SuperpositionMildICM.lean#L25"
+          },
+          {
+            "label": "GreensCDRP.superposition_isMildSolution_and_ae_continuousOn_Ioi_of_exponentially_bounded_initial_moments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/SuperpositionIsMildSolutionAndAeContinuousOnIoiOfExponentiallyBoundedInitialMoments.lean#L28"
+          },
+          {
+            "label": "GreensCDRP.superposition_isMildSolution_and_ae_continuousOn_Ici_of_exponentially_bounded_initial_moments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/SuperpositionIsMildSolutionAndAeContinuousOnIciOfExponentiallyBoundedInitialMoments.lean#L29"
+          },
+          {
+            "label": "GreensCDRP.HasExponentiallyBoundedInitialMoments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/HasExponentiallyBoundedInitialMoments.lean#L16"
+          },
+          {
+            "label": "GreensCDRP.initialDensityMeasure",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/MildSolutions/BG/InitialDensityMeasure.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-b.1",
+      "label": "Theorem B.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.kolmogorov_chentsov_isotropic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/KolmogorovChentsovIsotropic.lean#L21"
+          },
+          {
+            "label": "GreensCDRP.kolmogorov_chentsov_anisotropic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/KolmogorovChentsovAnisotropic.lean#L21"
+          },
+          {
+            "label": "GreensCDRP.kolmogorov_chentsov_isModification_of_ae_eq_on_dyadics",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Continuity/KolmogorovChentsovIsModificationOfAeEqOnDyadics.lean#L21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.1",
+      "label": "Lemma C.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_heat_sq_mul_heat_sq_div_heat_sq",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/HeatSquareIntegral.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.2",
+      "label": "Lemma C.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_sq",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/BridgeSquareIntegral.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.3",
+      "label": "Lemma C.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_sq_over_initial_time_interval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/IntegralBridgeSqOverInitialTimeInterval.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.4",
+      "label": "Lemma C.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_sq_over_terminal_time_interval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/IntegralBridgeSqOverTerminalTimeInterval.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.5",
+      "label": "Lemma C.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_mul_bridge_endpoint_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/BridgeCrossSpace.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-c.6",
+      "label": "Corollary C.6",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_space_increment_sq_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/BridgeIncrementSpace.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.7",
+      "label": "Lemma C.7",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_mul_bridge_at_two_end_times",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/IntegralBridgeMulBridgeAtTwoEndTimes.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.8",
+      "label": "Lemma C.8",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_mul_bridge_time_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/BridgeCrossTime.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.9",
+      "label": "Lemma C.9",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_time_increment_sq_le_near_zero",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/BridgeIncrementNearZero.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-c.10",
+      "label": "Proposition C.10",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.integral_bridge_time_increment_sq_le_min_gap_lt_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/IntegralBridgeTimeIncrementSqLeMinGapLtOne.lean#L17"
+          },
+          {
+            "label": "GreensCDRP.integral_bridge_time_increment_sq_le_min_gap_le_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Computations/IntegralBridgeTimeIncrementSqLeMinGapLeOne.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-d.1",
+      "label": "Lemma D.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.icm_union_zero_complete_separable_metric_family",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Topology/IcmUnionZeroCompleteSeparableMetricFamily.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-d.2",
+      "label": "Lemma D.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "GreensCDRP.cicm_complete_separable_metric",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/GreensCDRP/Frozen/Topology/CICMMetric.lean#L16"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "theorem-2.8",
+      "to": "corollary-2.9",
+      "evidence": "2.9, proof"
+    },
+    {
+      "from": "corollary-2.9",
+      "to": "remark-2.10",
+      "evidence": "2.10, proof"
+    },
+    {
+      "from": "lemma-a.5",
+      "to": "remark-2.10",
+      "evidence": "2.10, proof"
+    },
+    {
+      "from": "corollary-2.9",
+      "to": "remark-2.11",
+      "evidence": "2.11, proof"
+    },
+    {
+      "from": "proposition-5.2",
+      "to": "theorem-2.16",
+      "evidence": "2.16, proof"
+    },
+    {
+      "from": "theorem-2.16",
+      "to": "proposition-2.17",
+      "evidence": "2.17, proof"
+    }
+  ]
+}

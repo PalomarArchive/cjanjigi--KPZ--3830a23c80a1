@@ -42,4 +42,3 @@ The campaign produced a source inventory and dependency plan. The snapshot conta
 | Lemma 5.5 | For flat KPZ and every $\varepsilon>0$, $t^{-1/3}\sup_x(&#124;h(t,x)-h(t,0)&#124;-\varepsilon&#124;x&#124;)\to0$ in probability. | No dedicated paper certificate in this snapshot. |
 | Lemma A.1 | Exponential coordinate-increment tails for a continuous random function on a rectangle imply the stated logarithmically corrected modulus tail, with the displayed exponent and constant dependence. $d$ is finite, interval lengths positive, $\alpha_i\in(0,1)$, $\beta_i,r_i>0$, and $C,c>0$. | No dedicated paper certificate in this snapshot. |
 | Lemma A.2 | For any two-sided Brownian diffusivity and every $\alpha,\lambda>0$, $\mathbb E[(\int_{-1}^0 e^{B(y)+\lambda y}\,dy)^{-\alpha}]<\infty$. | No dedicated paper certificate in this snapshot. |
-| Corollary 1.2 | Theorem 1.1 | V-shaped exclusion and the earlier extremal classification alternative. |

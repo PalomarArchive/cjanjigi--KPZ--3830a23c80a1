@@ -1,0 +1,1364 @@
+{
+  "slug": "kpz-horizon",
+  "title": "Jointly invariant measures for the Kardar–Parisi–Zhang equation",
+  "authors": [
+    "Sean Groathouse",
+    "Firas Rassoul-Agha",
+    "Timo Seppäläinen",
+    "Evan Sorensen"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/kpz-horizon.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/kpz-horizon.md",
+  "clusters": [
+    {
+      "id": "section-1",
+      "title": "Main results",
+      "members": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "Queues and horizon laws",
+      "members": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "SHE and semi-discrete limits",
+      "members": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Joint invariance",
+      "members": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "id": "section-A",
+      "title": "Appendix A",
+      "members": [
+        "a.1",
+        "a.2",
+        "a.3",
+        "a.4",
+        "a.5"
+      ]
+    },
+    {
+      "id": "section-B",
+      "title": "Appendix B",
+      "members": [
+        "b.1",
+        "b.2",
+        "b.3",
+        "b.4",
+        "b.5"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "1.1",
+      "label": "1.1",
+      "title": "pinned KPZ (SHE) jointly invariant law",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Finite-projection invariance is sealed. Joint uniqueness and total ergodicity remain open here.",
+        "links": [
+          {
+            "label": "KPZHorizon.she_horizon_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/SheHorizonInvariant.lean#L19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1.2",
+      "label": "1.2",
+      "title": "horizon difference law, positive temperature",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.horizon_difference_full_line_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/DifferenceLaw/HorizonDifferenceFullLineLaw.lean#L22"
+          },
+          {
+            "label": "KPZHorizon.horizon_difference_half_line_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/DifferenceLaw/HorizonDifferenceHalfLineLaw.lean#L24"
+          },
+          {
+            "label": "KPZHorizon.differenceDrift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/DifferenceLaw/DifferenceDrift.lean#L9"
+          },
+          {
+            "label": "KPZHorizon.differenceWeight",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/DifferenceLaw/DifferenceWeight.lean#L14"
+          },
+          {
+            "label": "KPZHorizon.PositiveTailIntegralPath",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/DifferenceLaw/PositiveTailIntegralPath.lean#L10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1.3",
+      "label": "1.3",
+      "title": "dense jumps of the KPZ horizon",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Draft proof obligation and supporting declarations",
+        "links": [
+          {
+            "label": "KPZHorizon.horizon_jumps_every_edge",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HorizonJumps/HorizonJumpsEveryEdge.lean#L14"
+          },
+          {
+            "label": "PathLaws.Monotone.mem_jumpSet_iff_rational_jump_crossing",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MeasurableJumpSet/MemJumpSetIffRationalJumpCrossing.lean#L18"
+          },
+          {
+            "label": "PathLaws.Monotone.rational_jump_crossing_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MeasurableJumpSet/RationalJumpCrossingUnique.lean#L17"
+          },
+          {
+            "label": "PathLaws.Monotone.exists_measurable_rational_jump_code",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MeasurableJumpSet/ExistsMeasurableRationalJumpCode.lean#L18"
+          },
+          {
+            "label": "PathLaws.Monotone.countable_jumpSet",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MeasurableJumpSet/CountableJumpSet.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1.4",
+      "label": "1.4",
+      "title": "SHE Busemann exceptional directions",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "1.5",
+      "label": "1.5",
+      "title": "High- and zero-temperature limits",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. The high-temperature half has sealed declarations. The zero-temperature half was deferred.",
+        "links": [
+          {
+            "label": "KPZHorizon.horizon_high_temperature_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HighTemperatureLimit/HorizonHighTemperatureLimit.lean#L25"
+          },
+          {
+            "label": "KPZHorizon.horizon_rescaled_high_temperature_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HighTemperatureLimit/HorizonRescaledHighTemperatureLimit.lean#L25"
+          },
+          {
+            "label": "KPZHorizon.horizonTemperatureProfiles",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HighTemperatureLimit/HorizonTemperatureProfiles.lean#L20"
+          },
+          {
+            "label": "KPZHorizon.horizonRescaledProfiles",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HighTemperatureLimit/HorizonRescaledProfiles.lean#L22"
+          },
+          {
+            "label": "KPZHorizon.brownianAffineProfiles",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HighTemperatureLimit/BrownianAffineProfiles.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1.6",
+      "label": "1.6",
+      "title": "KPZ fixed point and directed-landscape Busemann fields (with KPZstep, DLstep)",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "2.1",
+      "label": "2.1",
+      "title": "queue maps (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Queues.d_iterate_simplex_formula",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/DIterateSimplexFormula.lean#L23"
+          },
+          {
+            "label": "PathLaws.Queues.r_exponential_formula",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/RExponentialFormula.lean#L15"
+          },
+          {
+            "label": "PathLaws.Queues.simplex_integrals_of_left_slopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/SimplexIntegralsOfLeftSlopes.lean#L16"
+          },
+          {
+            "label": "PathLaws.Queues.orderedSimplex",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/OrderedSimplex.lean#L10"
+          },
+          {
+            "label": "PathLaws.Queues.simplexWeight",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/SimplexWeight.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.2",
+      "label": "2.2",
+      "title": "queue maps (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Queues.queue_preserves_left_slopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/QueuePreservesLeftSlopes.lean#L19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.3",
+      "label": "2.3",
+      "title": "queue maps (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Queues.d_preserves_increment_order",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Queues/DPreservesIncrementOrder.lean#L19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.4",
+      "label": "2.4",
+      "title": "queue maps (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.script_d_mem_xSpace",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/StateSpace/ScriptDMemXSpace.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.5",
+      "label": "2.5",
+      "title": "finite-drift laws, weak continuity in drift and β > 0",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.WholeLine.continuous_restrictToWindow",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/WholeLineProducts/ContinuousRestrictToWindow.lean#L14"
+          },
+          {
+            "label": "PathLaws.WholeLine.continuous_bundleProfiles",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/WholeLineProducts/ContinuousBundleProfiles.lean#L14"
+          },
+          {
+            "label": "PathLaws.WholeLine.continuous_unbundleProfiles",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/WholeLineProducts/ContinuousUnbundleProfiles.lean#L14"
+          },
+          {
+            "label": "PathLaws.WholeLine.isTightMeasureSet_iff_window_restrictions",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/WholeLineProducts/IsTightMeasureSetIffWindowRestrictions.lean#L18"
+          },
+          {
+            "label": "PathLaws.WholeLine.tendsto_of_window_restrictions",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/WholeLineProducts/TendstoOfWindowRestrictions.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.6",
+      "label": "2.6",
+      "title": "queue scaling (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.is_two_sided_brownian_with_drift_rescale",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianWithDriftRescale.lean#L16"
+          },
+          {
+            "label": "PathLaws.is_two_sided_brownian_with_drift_reanchor",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianWithDriftReanchor.lean#L16"
+          },
+          {
+            "label": "PathLaws.Queues.queue_domain_tTransform",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/QueueScaling/QueueDomainTTransform.lean#L15"
+          },
+          {
+            "label": "PathLaws.Queues.is_d_tTransform",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/QueueScaling/IsDTTransform.lean#L16"
+          },
+          {
+            "label": "PathLaws.Queues.is_d_iterate_tTransform",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/QueueScaling/IsDIterateTTransform.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.7",
+      "label": "2.7",
+      "title": "intertwining (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Queues.d_intertwining",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Intertwining/DIntertwining.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.8",
+      "label": "2.8",
+      "title": "consistency (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.mu_subvector",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Consistency/MuSubvector.lean#L19"
+          },
+          {
+            "label": "KPZHorizon.nu_deletion_update",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Consistency/NuDeletionUpdate.lean#L20"
+          },
+          {
+            "label": "KPZHorizon.mu_delete_coordinate",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Consistency/MuDeleteCoordinate.lean#L19"
+          },
+          {
+            "label": "KPZHorizon.pathSubvector",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Consistency/PathSubvector.lean#L13"
+          },
+          {
+            "label": "KPZHorizon.subvectorDrifts",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Consistency/SubvectorDrifts.lean#L10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.9",
+      "label": "2.9",
+      "title": "OCY invariance (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.standard_driver_law_exists_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/QueueChain/StandardDriverLawExistsUnique.lean#L14"
+          },
+          {
+            "label": "KPZHorizon.queue_update_well_defined",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/QueueChain/QueueUpdateWellDefined.lean#L19"
+          },
+          {
+            "label": "KPZHorizon.queue_update_measurable",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/QueueChain/QueueUpdateMeasurable.lean#L16"
+          },
+          {
+            "label": "KPZHorizon.queue_kernel_exists_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/QueueChain/QueueKernelExistsUnique.lean#L15"
+          },
+          {
+            "label": "KPZHorizon.queue_kernel_markov",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/QueueChain/QueueKernelMarkov.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.10",
+      "label": "2.10",
+      "title": "KPZ horizon law (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Cadlag.measurable_eval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/MeasurableEval.lean#L16"
+          },
+          {
+            "label": "PathLaws.Cadlag.measurable_iff_eval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/MeasurableIffEval.lean#L17"
+          },
+          {
+            "label": "PathLaws.Cadlag.measurable_profileProjection",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/MeasurableProfileProjection.lean#L16"
+          },
+          {
+            "label": "PathLaws.Cadlag.measurableSpace_eq_iSup_profileProjection",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/MeasurableSpaceEqISupProfileProjection.lean#L19"
+          },
+          {
+            "label": "PathLaws.Cadlag.measurableSpace_eq_comap_denseRestriction",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/MeasurableSpaceEqComapDenseRestriction.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.11",
+      "label": "2.11",
+      "title": "(i)–(iii) milestone 1; (iv) later (uses 3.2, 4.3)",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Draft proof obligation and supporting declarations",
+        "links": [
+          {
+            "label": "KPZHorizon.horizon_translation_invariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Horizon/HorizonTranslationInvariance.lean#L23"
+          },
+          {
+            "label": "KPZHorizon.horizon_scaling_invariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Horizon/HorizonScalingInvariance.lean#L25"
+          },
+          {
+            "label": "KPZHorizon.horizon_drift_increment_stationarity",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Horizon/HorizonDriftIncrementStationarity.lean#L24"
+          },
+          {
+            "label": "KPZHorizon.horizon_reflection_invariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/HorizonReflection/HorizonReflectionInvariance.lean#L14"
+          },
+          {
+            "label": "KPZHorizon.horizonReanchorFamily",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Horizon/HorizonReanchorFamily.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.12",
+      "label": "2.12",
+      "title": "monotone process lemma",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Monotone.scaled_increment_probability_tendsto_zero",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MonotoneIncrementCounts/ScaledIncrementProbabilityTendstoZero.lean#L18"
+          },
+          {
+            "label": "PathLaws.Monotone.has_stationary_increments",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MonotoneIncrementCounts/HasStationaryIncrements.lean#L13"
+          },
+          {
+            "label": "PathLaws.Monotone.incrementExceedanceEvent",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MonotoneIncrementCounts/IncrementExceedanceEvent.lean#L11"
+          },
+          {
+            "label": "PathLaws.Monotone.meshIncrementCount",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/MonotoneIncrementCounts/MeshIncrementCount.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.13",
+      "label": "2.13",
+      "title": "positive-temperature discontinuity (KH-E erratum at y = 0)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.horizon_drift_continuity_probability_lt_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/NoncontinuousDrift/HorizonDriftContinuityProbabilityLtOne.lean#L14"
+          },
+          {
+            "label": "KPZHorizon.horizonDriftProcess",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/NoncontinuousDrift/HorizonDriftProcess.lean#L9"
+          },
+          {
+            "label": "KPZHorizon.horizonDriftContinuityEvent",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/NoncontinuousDrift/HorizonDriftContinuityEvent.lean#L9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.1",
+      "label": "3.1",
+      "title": "continuous Green field (SHE)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.she_green_shift_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/Green/SheGreenShiftInvariant.lean#L18"
+          },
+          {
+            "label": "KPZHorizon.she_green_reflection_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/Green/SheGreenReflectionInvariant.lean#L18"
+          },
+          {
+            "label": "KPZHorizon.she_green_scaling_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/Green/SheGreenScalingInvariant.lean#L18"
+          },
+          {
+            "label": "KPZHorizon.she_green_second_moment_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/Green/SheGreenSecondMomentLe.lean#L16"
+          },
+          {
+            "label": "KPZHorizon.sheShiftedGreen",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/Green/SheShiftedGreen.lean#L11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.2",
+      "label": "3.2",
+      "title": "SHE Busemann process (ergodicity campaign input)",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. See the Busemann construction gaps in the ergodicity guide.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.3",
+      "label": "3.3",
+      "title": "SHE Busemann uniqueness",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed",
+        "links": []
+      }
+    },
+    {
+      "id": "3.4",
+      "label": "3.4",
+      "title": "Poisson transition bound (OCY → SHE)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Poisson.inv_factorial_sq_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/PoissonSimplex/InvFactorialSqLe.lean#L12"
+          },
+          {
+            "label": "PathLaws.Simplex.orderedSimplex_self",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/PoissonSimplex/OrderedSimplexSelf.lean#L12"
+          },
+          {
+            "label": "KPZHorizon.poisson_sq_product_bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/PoissonProduct/PoissonSqProductBound.lean#L15"
+          },
+          {
+            "label": "KPZHorizon.poisson_g_integral",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/PoissonProduct/PoissonGIntegral.lean#L18"
+          },
+          {
+            "label": "KPZHorizon.poisson_sq_product_zero_order",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/PoissonProduct/PoissonSqProductZeroOrder.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.5",
+      "label": "3.5",
+      "title": "semi-discrete mild equation",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.StochasticIntegral.isBrownianVectorOn_forwardWindow",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StochasticForwardWindow/IsBrownianVectorOnForwardWindow.lean#L18"
+          },
+          {
+            "label": "PathLaws.StochasticIntegral.brownianExponential_integral",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StochasticForwardWindow/BrownianExponentialIntegral.lean#L15"
+          },
+          {
+            "label": "PathLaws.StochasticIntegral.deterministic_kernel_stochastic_fubini",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StochasticDeterministicKernel/DeterministicKernelStochasticFubini.lean#L17"
+          },
+          {
+            "label": "KPZHorizon.ySd_l2_bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/Mild/YSdL2Bound.lean#L16"
+          },
+          {
+            "label": "KPZHorizon.ySd_restarted_mild",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/Mild/YSdRestartedMild.lean#L27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.6",
+      "label": "3.6",
+      "title": "semi-discrete chaos expansion",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.StochasticIntegral.deterministic_kernel_stochastic_fubini",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StochasticDeterministicKernel/DeterministicKernelStochasticFubini.lean#L17"
+          },
+          {
+            "label": "KPZHorizon.sdChaosKernel_memLp",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/Chaos/SdChaosKernelMemLp.lean#L16"
+          },
+          {
+            "label": "KPZHorizon.sdChaosKernel_sq_integral_eq",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/Chaos/SdChaosKernelSqIntegralEq.lean#L17"
+          },
+          {
+            "label": "KPZHorizon.exists_sd_chaos_expansion",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/Chaos/ExistsSdChaosExpansion.lean#L22"
+          },
+          {
+            "label": "PathLaws.StochasticIntegral.deterministic_kernel_l2",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StochasticDeterministicKernel/DeterministicKernelL2.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.7",
+      "label": "3.7",
+      "title": "strip white-noise coupling",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.exists_strip_coupling",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/StripCoupling/ExistsStripCoupling.lean#L20"
+          },
+          {
+            "label": "KPZHorizon.stripChaosKernel",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/StripCoupling/StripChaosKernel.lean#L11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.8",
+      "label": "3.8",
+      "title": "Poisson-to-heat kernel limits",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.pN_tendsto_heat",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/PoissonHeat/PNTendstoHeat.lean#L15"
+          },
+          {
+            "label": "KPZHorizon.integral_exp_abs_mul_pN_pow_tendsto",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/PoissonHeat/IntegralExpAbsMulPNPowTendsto.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.9",
+      "label": "3.9",
+      "title": "OCY → SHE convergence",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.exists_ocy_scaling_coupling",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/ScalingLimit/ExistsOcyScalingCoupling.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.10",
+      "label": "3.10",
+      "title": "boundary integral convergence",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.exists_ocy_boundary_coupling",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/BoundaryLimit/ExistsOcyBoundaryCoupling.lean#L23"
+          },
+          {
+            "label": "KPZHorizon.boundary_mean_growth",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/OCY/BoundaryLimit/BoundaryMeanGrowth.lean#L11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.11",
+      "label": "3.11",
+      "title": "discretized simplex integral limit",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.FlooredSimplex.interior_density_tendsto_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/FlooredSimplexLimit/InteriorDensityTendstoAe.lean#L18"
+          },
+          {
+            "label": "PathLaws.FlooredSimplex.interior_density_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/FlooredSimplexLimit/InteriorDensityLe.lean#L18"
+          },
+          {
+            "label": "PathLaws.FlooredSimplex.interior_integral_tendsto",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/FlooredSimplexLimit/InteriorIntegralTendsto.lean#L18"
+          },
+          {
+            "label": "PathLaws.FlooredSimplex.all_small_cell_eventually_empty",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/FlooredSimplexLimit/AllSmallCellEventuallyEmpty.lean#L15"
+          },
+          {
+            "label": "PathLaws.FlooredSimplex.boundary_case_one",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/FlooredSimplexLimit/BoundaryCaseOne.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.1",
+      "label": "4.1",
+      "title": "semi-discrete invariance (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.zBoundary_zero_exp",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SemiDiscrete/ZBoundaryZeroExp.lean#L24"
+          },
+          {
+            "label": "KPZHorizon.normalized_sd_boundary_zero_queue",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SemiDiscrete/NormalizedSdBoundaryZeroQueue.lean#L26"
+          },
+          {
+            "label": "KPZHorizon.zBoundary_succ_exp",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SemiDiscrete/ZBoundarySuccExp.lean#L25"
+          },
+          {
+            "label": "KPZHorizon.normalized_sd_boundary_succ_queue",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SemiDiscrete/NormalizedSdBoundarySuccQueue.lean#L26"
+          },
+          {
+            "label": "KPZHorizon.normalized_sd_boundary_common_driver",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SemiDiscrete/NormalizedSdBoundaryCommonDriver.lean#L26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.2",
+      "label": "4.2",
+      "title": "SHE joint invariance",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed finite-projection invariance at each fixed positive time.",
+        "links": [
+          {
+            "label": "KPZHorizon.she_horizon_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/SheHorizonInvariant.lean#L19"
+          },
+          {
+            "label": "KPZHorizon.she_invar_rescaled_boundary_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/SheInvarRescaledBoundaryLaw.lean#L22"
+          },
+          {
+            "label": "KPZHorizon.sheInvarTemperature",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/SheInvarTemperature.lean#L12"
+          },
+          {
+            "label": "KPZHorizon.sheInvarDrift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/SheInvarDrift.lean#L12"
+          },
+          {
+            "label": "KPZHorizon.is_normalized_she_boundary",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/SHE/HorizonInvariant/IsNormalizedSheBoundary.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.3",
+      "label": "4.3",
+      "title": "SHE Busemann = KPZ horizon",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed. Full field identification remains to be reconciled.",
+        "links": [
+          {
+            "label": "PathLaws.Cadlag.isCadlag_of_pointwise_one_sided_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Cadlag/IsCadlagOfPointwiseOneSidedLimits.lean#L19"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a.1",
+      "label": "A.1",
+      "title": "",
+      "summary": "Brownian Burke pair law (milestone 1); cut clause O1 in scope but not milestone 1",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.isTwoSidedBrownianReal_glue",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianRealGlue.lean#L16"
+          },
+          {
+            "label": "PathLaws.isTwoSidedBrownianReal_iff_drift_one_zero",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianRealIffDriftOneZero.lean#L16"
+          },
+          {
+            "label": "PathLaws.is_two_sided_brownian_with_drift_affine",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianWithDriftAffine.lean#L17"
+          },
+          {
+            "label": "PathLaws.existsUnique_two_sided_brownian_with_drift_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/ExistsUniqueTwoSidedBrownianWithDriftLaw.lean#L15"
+          },
+          {
+            "label": "PathLaws.is_two_sided_brownian_with_drift_aemeasurable_zero",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianWithDriftAemeasurableZero.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a.2",
+      "label": "A.2",
+      "title": "Dufresne Gamma law (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.is_two_sided_brownian_with_drift_reflect",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/BrownianTools/IsTwoSidedBrownianWithDriftReflect.lean#L16"
+          },
+          {
+            "label": "PathLaws.map_gammaMeasure_mul",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/ScalarLaws/MapGammaMeasureMul.lean#L14"
+          },
+          {
+            "label": "PathLaws.hasLaw_gammaMeasure_mul",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/ScalarLaws/HasLawGammaMeasureMul.lean#L14"
+          },
+          {
+            "label": "KPZHorizon.reciprocal_exponential_functional_gamma",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Inputs/ReciprocalExponentialFunctionalGamma.lean#L19"
+          },
+          {
+            "label": "PathLaws.StationaryOCY.reciprocal_exponential_functional_gamma_of_full",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/StationaryOCYBurke/ReciprocalExponentialFunctionalGammaOfFull.lean#L23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a.3",
+      "label": "A.3",
+      "title": "extended intertwining (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "PathLaws.Queues.d_iterate_extended_intertwining",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Intertwining/DIterateExtendedIntertwining.lean#L17"
+          },
+          {
+            "label": "PathLaws.Queues.d_iterate_intertwining",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Intertwining/DIterateIntertwining.lean#L16"
+          },
+          {
+            "label": "PathLaws.Queues.is_residual_chain",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Intertwining/IsResidualChain.lean#L12"
+          },
+          {
+            "label": "PathLaws.Queues.pathTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KH/Intertwining/PathTail.lean#L11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a.4",
+      "label": "A.4",
+      "title": "multiline map (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.multiline_update_well_defined",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Multiline/MultilineUpdateWellDefined.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a.5",
+      "label": "A.5",
+      "title": "multiline invariance (milestone 1)",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations linked to this result",
+        "links": [
+          {
+            "label": "KPZHorizon.multiline_invariant_distribution",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZHorizon/Frozen/Multiline/MultilineInvariantDistribution.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b.1",
+      "label": "B.1",
+      "title": "stationary horizon (zero temperature)",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "b.2",
+      "label": "B.2",
+      "title": "stationary-horizon scaling",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "b.3",
+      "label": "B.3",
+      "title": "zero-temperature queue representation",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "b.4",
+      "label": "B.4",
+      "title": "directed-landscape Busemann family",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "b.5",
+      "label": "B.5",
+      "title": "directed-landscape time reversal",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. Deferred scope.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "2.1",
+      "to": "1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "4.2",
+      "to": "1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "3.3",
+      "to": "1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "4.3",
+      "to": "1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "1.2",
+      "evidence": "1.2, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "1.2",
+      "evidence": "1.2, proof"
+    },
+    {
+      "from": "2.13",
+      "to": "1.3",
+      "evidence": "1.3, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "1.3",
+      "evidence": "1.3, proof"
+    },
+    {
+      "from": "4.3",
+      "to": "1.3",
+      "evidence": "1.3, proof"
+    },
+    {
+      "from": "1.3",
+      "to": "1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "4.3",
+      "to": "1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "1.5",
+      "to": "1.6",
+      "evidence": "1.6, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "2.2",
+      "evidence": "2.2, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "2.3",
+      "evidence": "2.3, proof"
+    },
+    {
+      "from": "2.2",
+      "to": "2.4",
+      "evidence": "2.4, proof"
+    },
+    {
+      "from": "2.3",
+      "to": "2.4",
+      "evidence": "2.4, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "2.6",
+      "evidence": "2.6, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "2.7",
+      "evidence": "2.7, proof"
+    },
+    {
+      "from": "2.6",
+      "to": "2.7",
+      "evidence": "2.7, proof"
+    },
+    {
+      "from": "a.3",
+      "to": "2.8",
+      "evidence": "2.8, proof"
+    },
+    {
+      "from": "a.5",
+      "to": "2.8",
+      "evidence": "2.8, proof"
+    },
+    {
+      "from": "2.4",
+      "to": "2.9",
+      "evidence": "2.9, proof"
+    },
+    {
+      "from": "a.3",
+      "to": "2.9",
+      "evidence": "2.9, proof"
+    },
+    {
+      "from": "a.4",
+      "to": "2.9",
+      "evidence": "2.9, proof"
+    },
+    {
+      "from": "a.5",
+      "to": "2.9",
+      "evidence": "2.9, proof"
+    },
+    {
+      "from": "2.4",
+      "to": "2.10",
+      "evidence": "2.10, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "2.10",
+      "evidence": "2.10, proof"
+    },
+    {
+      "from": "2.8",
+      "to": "2.10",
+      "evidence": "2.10, proof"
+    },
+    {
+      "from": "1.2",
+      "to": "2.13",
+      "evidence": "2.13, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "2.13",
+      "evidence": "2.13, proof"
+    },
+    {
+      "from": "2.11",
+      "to": "2.13",
+      "evidence": "2.13, proof"
+    },
+    {
+      "from": "2.12",
+      "to": "2.13",
+      "evidence": "2.13, proof"
+    },
+    {
+      "from": "3.1",
+      "to": "3.3",
+      "evidence": "3.3, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "3.3",
+      "evidence": "3.3, proof"
+    },
+    {
+      "from": "3.4",
+      "to": "3.6",
+      "evidence": "3.6, proof"
+    },
+    {
+      "from": "3.5",
+      "to": "3.6",
+      "evidence": "3.6, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "3.7",
+      "evidence": "3.7, proof"
+    },
+    {
+      "from": "3.4",
+      "to": "3.9",
+      "evidence": "3.9, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "3.9",
+      "evidence": "3.9, proof"
+    },
+    {
+      "from": "3.7",
+      "to": "3.9",
+      "evidence": "3.9, proof"
+    },
+    {
+      "from": "3.8",
+      "to": "3.9",
+      "evidence": "3.9, proof"
+    },
+    {
+      "from": "3.11",
+      "to": "3.9",
+      "evidence": "3.9, proof"
+    },
+    {
+      "from": "3.5",
+      "to": "3.10",
+      "evidence": "3.10, proof"
+    },
+    {
+      "from": "3.8",
+      "to": "3.10",
+      "evidence": "3.10, proof"
+    },
+    {
+      "from": "3.9",
+      "to": "3.10",
+      "evidence": "3.10, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "2.9",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "4.2",
+      "evidence": "4.2, proof"
+    },
+    {
+      "from": "2.11",
+      "to": "4.2",
+      "evidence": "4.2, proof"
+    },
+    {
+      "from": "3.10",
+      "to": "4.2",
+      "evidence": "4.2, proof"
+    },
+    {
+      "from": "4.1",
+      "to": "4.2",
+      "evidence": "4.2, proof"
+    },
+    {
+      "from": "2.10",
+      "to": "4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "3.3",
+      "to": "4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "4.2",
+      "to": "4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "2.7",
+      "to": "a.3",
+      "evidence": "A.3, proof"
+    },
+    {
+      "from": "2.2",
+      "to": "a.4",
+      "evidence": "A.4, proof"
+    },
+    {
+      "from": "a.1",
+      "to": "a.5",
+      "evidence": "A.5, proof"
+    },
+    {
+      "from": "a.4",
+      "to": "a.5",
+      "evidence": "A.5, proof"
+    },
+    {
+      "from": "b.1",
+      "to": "b.4",
+      "evidence": "B.4, proof"
+    }
+  ]
+}

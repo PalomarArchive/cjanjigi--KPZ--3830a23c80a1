@@ -1,0 +1,627 @@
+{
+  "slug": "kpz-shocks",
+  "title": "Viscous shock fluctuations in KPZ",
+  "authors": [
+    "Alexander Dunlap",
+    "Evan Sorensen"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/kpz-shocks.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/kpz-shocks.md",
+  "clusters": [
+    {
+      "id": "section-1",
+      "title": "Main results",
+      "members": [
+        "theorem-1.1",
+        "corollary-1.2",
+        "theorem-1.3",
+        "theorem-1.4",
+        "theorem-1.6",
+        "theorem-1.7",
+        "theorem-1.8",
+        "theorem-1.9"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "Evolution and shock geometry",
+      "members": [
+        "proposition-2.1",
+        "proposition-2.2",
+        "proposition-2.3",
+        "proposition-2.4",
+        "lemma-2.6",
+        "proposition-2.8",
+        "proposition-2.10",
+        "proposition-2.11",
+        "lemma-2.13",
+        "lemma-2.14",
+        "lemma-2.15",
+        "lemma-2.16"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Flat height fluctuations",
+      "members": [
+        "proposition-3.1",
+        "lemma-3.2",
+        "lemma-3.3",
+        "lemma-3.4",
+        "corollary-3.5",
+        "lemma-3.6"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "V-shaped solutions",
+      "members": [
+        "lemma-4.1",
+        "lemma-4.2",
+        "proposition-4.3"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Shock-location fluctuations",
+      "members": [
+        "lemma-5.1",
+        "lemma-5.2",
+        "lemma-5.3",
+        "lemma-5.4",
+        "lemma-5.5"
+      ]
+    },
+    {
+      "id": "section-A",
+      "title": "Appendix A",
+      "members": [
+        "lemma-a.1",
+        "lemma-a.2"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-1.1",
+      "label": "Theorem 1.1",
+      "title": "Exclusion of V-shaped invariant laws",
+      "summary": "For every $\\theta>0$, no invariant probability law for recentered KPZ on $\\mathcal C_{\\rm KPZ;0}$ is supported on $\\mathcal V(\\theta)$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Pullback attraction, joint SHE invariance and a subdiffusive stationary-height variance bound.",
+        "links": []
+      }
+    },
+    {
+      "id": "corollary-1.2",
+      "label": "Corollary 1.2",
+      "title": "Classification of extremal invariant laws",
+      "summary": "Every extremal invariant probability law on the pinned KPZ space is $\\mu_\\rho$ for some deterministic $\\rho\\in\\mathbb R$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "V-shaped exclusion and the earlier extremal classification alternative.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.3",
+      "label": "Theorem 1.3",
+      "title": "Stationary height fluctuations",
+      "summary": "For $\\theta>0$, noise-independent initial pair with law $\\nu_\\theta$ gives $t^{-1/2}(h_+-h_-)(t,0)\\Rightarrow N(0,2\\theta)$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Joint SHE invariance and the stationary-height variance estimate.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.4",
+      "label": "Theorem 1.4",
+      "title": "Flat height fluctuations",
+      "summary": "For deterministic initial heights $\\pm\\theta x$, $\\theta>0$, $t^{-1/3}(h_+-h_-)(t,0)\\Rightarrow(X_1-X_2)/2$, with independent GOE Tracy–Widom variables.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Flat KPZ fixed-point convergence, the flat GOE law and half-line solution theory.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.6",
+      "label": "Theorem 1.6",
+      "title": "Tightness and occupation measures",
+      "summary": "For fixed $f_{\\mathsf V}\\in\\mathcal C_{\\rm KPZ}$ with $f_{\\mathsf V}(x)/|x|\\to\\theta>0$: (i) all recentered time marginals, including $t=0$, are tight; (ii) every weak subsequential occupation-law limit is $(1-\\zeta)\\mu_{-\\theta}+\\zeta\\mu_\\theta$, with $\\zeta\\in[0,1]$ allowed to depend on the subsequence. $U_T$ is independent.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Pullback attraction for tightness. Classification and stationary-law decomposition for the mixture conclusion.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.7",
+      "label": "Theorem 1.7",
+      "title": "Pullback subsequences",
+      "summary": "On one full-probability event, every continuous V-shaped $f_{\\mathsf V}$, and every sequence $T_k\\uparrow\\infty$, has a possibly random subsequence and $\\xi\\in[0,1]$ such that the pullback recentered solutions converge in the KPZ topology to $\\log(\\xi e^{\\bar f_-}+(1-\\xi)e^{\\bar f_+})$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Jointly invariant positive-temperature initial law and pullback attraction.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.8",
+      "label": "Theorem 1.8",
+      "title": "Stationarity viewed from the shock",
+      "summary": "Intended assertion: the density-defined $\\hat\\nu_\\theta$ is a probability law; the pair has a unique shock location at every time; recentering at that location preserves its law. The V-shaped third coordinate is determined by $V$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Joint stationarity, identification of the tilted law and the shock-centered transition.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-1.9",
+      "label": "Theorem 1.9",
+      "title": "Shock-location fluctuations",
+      "summary": "$\\theta>0$. Under noise-independent $\\nu_\\theta$ data: unique $b_t$, $t^{-1/2}b_t\\Rightarrow N(0,(2\\theta)^{-1})$. Under deterministic $\\pm\\theta x$: unique $b_t$, $t^{-1/3}b_t\\Rightarrow(X_1-X_2)/(4\\theta)$. Under noise-independent $\\hat\\nu_\\theta$: both the Gaussian height-difference and shock limits hold.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Stationary variance, restricted-integral shape and flat scaling estimates for the respective cases.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.1",
+      "label": "Proposition 2.1",
+      "title": "",
+      "summary": "For $N\\in\\mathbb N$, continuous linear $g$ with $g[\\mathrm{const}(g[f])]=g[f]$, the projected coupled evolution is Markov and its transition operators preserve bounded continuous functions.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.2",
+      "label": "Proposition 2.2",
+      "title": "",
+      "summary": "Log-sum-exp of two same-noise physical KPZ solutions is again the physical solution from the log-sum-exp initial data.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.3",
+      "label": "Proposition 2.3",
+      "title": "",
+      "summary": "If $\\theta>0$ and initial pair lies in $\\mathcal X(\\theta)$ at $s$, it remains there for every $t>s$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.4",
+      "label": "Proposition 2.4",
+      "title": "",
+      "summary": "As a continuous four-parameter process on $s<t$, $Z$ is invariant in law under every real space-time shift, the stated space/time reflections, and every real shear with its exponential factor.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Green-field symmetries are available in the companion formalization. Check the exact coordinate transformations.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-2.6",
+      "label": "Lemma 2.6",
+      "title": "",
+      "summary": "On one full event: all $\\theta\\in\\mathbb R$, extended endpoints $-\\infty\\le\\lambda_1<\\lambda_2\\le\\infty$, and bounded terminal shift windows have the displayed uniform restricted-integral shape limit.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Requires the restricted-integral shape with unbounded source intervals and compact terminal shifts.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.8",
+      "label": "Proposition 2.8",
+      "title": "",
+      "summary": "Brownian-with-drift initial data independent of the noise retain law $\\mu_\\theta$ after pinning, for every $t>0$, $\\theta\\in\\mathbb R$.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Brownian invariance is available in the Gu–Quastel formalization in pinned height form.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.10",
+      "label": "Proposition 2.10",
+      "title": "",
+      "summary": "For $\\theta>0$, a noise-independent pair with law $\\nu_\\theta$ at any $s$ has the same joint recentered law at every $t>s$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-2.11",
+      "label": "Proposition 2.11",
+      "title": "",
+      "summary": "For fixed $\\theta>0$, one noise-dependent pair $\\bar f\\sim\\nu_\\theta$, on one full event, attracts every fixed input pair in $\\mathcal Y(\\theta)$ under pullback evolution, in the full pinned KPZ topology. Forward recentered laws consequently converge to $\\nu_\\theta$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-2.13",
+      "label": "Lemma 2.13",
+      "title": "",
+      "summary": "$\\pi_x\\mathcal D[f]=\\mathcal D[\\pi_xf]$ for every $f\\in\\mathcal Y_0(\\theta)$, $x\\in\\mathbb R$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-2.14",
+      "label": "Lemma 2.14",
+      "title": "",
+      "summary": "For every bounded continuous test on the pinned pair space, averaging shock-centered vertical displacements of a $\\nu_\\theta$-pair converges to its $\\hat\\nu_\\theta$ expectation.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-2.15",
+      "label": "Lemma 2.15",
+      "title": "",
+      "summary": "Adding the same real constant to both coordinates of any $f\\in\\mathcal X(\\theta)$ does not change its shock-centered pair.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-2.16",
+      "label": "Lemma 2.16",
+      "title": "",
+      "summary": "For random $f\\in\\mathcal X(\\theta)$ independent of the noise, evolution followed by shock centering has the same law whether or not $f$ was first shock centered, for every $t>0$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-3.1",
+      "label": "Proposition 3.1",
+      "title": "",
+      "summary": "Flat KPZ, with exactly the displayed $2^{1/3}$, $T^{2/3}$, $T^{-1/3}$, and $Tt/24$ normalizations, converges in law locally uniformly on positive time-space to the continuous flat KPZ fixed point.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.2",
+      "label": "Lemma 3.2",
+      "title": "",
+      "summary": "For every real slope $\\theta$, flat sloped initial data $\\theta x$ give the centered one-point limit $X/2$, with GOE Tracy–Widom $X$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.3",
+      "label": "Lemma 3.3",
+      "title": "",
+      "summary": "For fixed $\\theta>0$, $Q_{\\pm\\theta,t,\\pm\\sqrt t}(A_{t,\\pm})\\to1$ in probability.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.4",
+      "label": "Lemma 3.4",
+      "title": "",
+      "summary": "The restricted polymer partition functions solve the corresponding half-line SHE with exponential initial data and zero boundary.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "corollary-3.5",
+      "label": "Corollary 3.5",
+      "title": "",
+      "summary": "The two half-line solutions are measurable from their respective restricted noises and hence independent.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.6",
+      "label": "Lemma 3.6",
+      "title": "",
+      "summary": "Each grid-restricted partition function satisfies the displayed approximate mild equation.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-4.1",
+      "label": "Lemma 4.1",
+      "title": "",
+      "summary": "For each $\\theta>0$, a deterministic measurable $\\mathbf A:\\mathcal V(\\theta)\\to\\mathcal X(\\theta)$ satisfies $V\\mathbf A=\\mathrm{id}$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-4.2",
+      "label": "Lemma 4.2",
+      "title": "",
+      "summary": "For an ordered pair in $\\mathcal X(\\theta)$, if the plus height dominates at zero, the recentered V-profile is within $\\log2$ of the plus profile on $x\\ge0$; with opposite dominance, the minus statement holds on $x\\le0$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-4.3",
+      "label": "Proposition 4.3",
+      "title": "",
+      "summary": "Precise invariant-law formulation of Theorem 1.1, with V-support and independent initial data. Standing scope is $\\theta>0$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-5.1",
+      "label": "Lemma 5.1",
+      "title": "",
+      "summary": "If each fixed-time $\\mathcal J(t,\\cdot)$ is a.s. continuous, strictly increasing, has slope $2\\theta>0$ at both ends, $t^{-\\alpha}\\mathcal J(t,0)\\Rightarrow Y$ for $\\alpha>0$ and finite $Y$, and every envelope $t^{-\\alpha}M_{t,\\varepsilon,\\theta}\\to0$ in probability, then its unique zero satisfies $t^{-\\alpha}b_t\\Rightarrow-Y/(2\\theta)$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-5.2",
+      "label": "Lemma 5.2",
+      "title": "",
+      "summary": "Constants $C<\\infty,c>0$, independent of $t\\ge1,x,y\\in\\mathbb R,m\\ge0$, give $\\mathbb P(|H_t(x\\mid y)|>m)\\le Ce^{-cm^{3/2}}$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-5.3",
+      "label": "Lemma 5.3",
+      "title": "",
+      "summary": "Constants $C,c$ uniform in $y\\in\\mathbb R,t\\ge1,m\\ge0,\\varepsilon\\in(0,1]$ bound the interval supremum of $H_t(x)-H_t(y)$ at threshold $\\sqrt\\varepsilon\\,m$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-5.4",
+      "label": "Lemma 5.4",
+      "title": "",
+      "summary": "For flat initial data and each compact $K\\subset\\mathbb R$, constants depending on $K$ give a uniform $t>1$, $m\\ge0$ tail $Ce^{-cm^{3/4}}$ for the scaled height supremum.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-5.5",
+      "label": "Lemma 5.5",
+      "title": "",
+      "summary": "For flat KPZ and every $\\varepsilon>0$, $t^{-1/3}\\sup_x(|h(t,x)-h(t,0)|-\\varepsilon|x|)\\to0$ in probability.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-a.1",
+      "label": "Lemma A.1",
+      "title": "",
+      "summary": "Exponential coordinate-increment tails for a continuous random function on a rectangle imply the stated logarithmically corrected modulus tail, with the displayed exponent and constant dependence. $d$ is finite, interval lengths positive, $\\alpha_i\\in(0,1)$, $\\beta_i,r_i>0$, and $C,c>0$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-a.2",
+      "label": "Lemma A.2",
+      "title": "",
+      "summary": "For any two-sided Brownian diffusivity and every $\\alpha,\\lambda>0$, $\\mathbb E[(\\int_{-1}^0 e^{B(y)+\\lambda y}\\,dy)^{-\\alpha}]<\\infty$.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "No dedicated paper certificate in this snapshot.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "proposition-4.3",
+      "to": "theorem-1.1",
+      "evidence": "1.1, proof"
+    },
+    {
+      "from": "theorem-1.1",
+      "to": "corollary-1.2",
+      "evidence": "1.2, proof"
+    },
+    {
+      "from": "lemma-3.2",
+      "to": "theorem-1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "lemma-3.3",
+      "to": "theorem-1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "corollary-3.5",
+      "to": "theorem-1.4",
+      "evidence": "1.4, proof"
+    },
+    {
+      "from": "corollary-1.2",
+      "to": "theorem-1.6",
+      "evidence": "1.6, proof"
+    },
+    {
+      "from": "proposition-2.1",
+      "to": "theorem-1.6",
+      "evidence": "1.6, proof"
+    },
+    {
+      "from": "proposition-2.11",
+      "to": "theorem-1.6",
+      "evidence": "1.6, proof"
+    },
+    {
+      "from": "lemma-4.2",
+      "to": "theorem-1.6",
+      "evidence": "1.6, proof"
+    },
+    {
+      "from": "proposition-2.11",
+      "to": "theorem-1.7",
+      "evidence": "1.7, proof"
+    },
+    {
+      "from": "lemma-4.1",
+      "to": "theorem-1.7",
+      "evidence": "1.7, proof"
+    },
+    {
+      "from": "lemma-2.13",
+      "to": "theorem-1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "lemma-2.14",
+      "to": "theorem-1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "lemma-2.15",
+      "to": "theorem-1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "lemma-2.16",
+      "to": "theorem-1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "theorem-1.3",
+      "to": "theorem-1.9",
+      "evidence": "1.9, proof"
+    },
+    {
+      "from": "theorem-1.4",
+      "to": "theorem-1.9",
+      "evidence": "1.9, proof"
+    },
+    {
+      "from": "lemma-5.1",
+      "to": "theorem-1.9",
+      "evidence": "1.9, proof"
+    },
+    {
+      "from": "lemma-5.5",
+      "to": "theorem-1.9",
+      "evidence": "1.9, proof"
+    },
+    {
+      "from": "proposition-3.1",
+      "to": "lemma-3.2",
+      "evidence": "3.2, proof"
+    },
+    {
+      "from": "lemma-3.4",
+      "to": "corollary-3.5",
+      "evidence": "3.5, proof"
+    },
+    {
+      "from": "proposition-2.1",
+      "to": "proposition-4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "proposition-2.11",
+      "to": "proposition-4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "theorem-1.3",
+      "to": "proposition-4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "lemma-5.2",
+      "to": "lemma-5.4",
+      "evidence": "5.4, proof"
+    },
+    {
+      "from": "lemma-5.3",
+      "to": "lemma-5.4",
+      "evidence": "5.4, proof"
+    },
+    {
+      "from": "lemma-a.1",
+      "to": "lemma-5.4",
+      "evidence": "5.4, proof"
+    },
+    {
+      "from": "lemma-5.4",
+      "to": "lemma-5.5",
+      "evidence": "5.5, proof"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "brownian-invariance",
+  "title": "Integration by parts and invariant measure for KPZ",
+  "authors": [
+    "Yu Gu",
+    "Jeremy Quastel"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/brownian-invariance.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/brownian-invariance.md",
+  "clusters": [
+    {
+      "id": "section-2",
+      "title": "Invariance and integration by parts",
+      "members": [
+        "theorem-2.1",
+        "proposition-2.2",
+        "proposition-2.3",
+        "remark-2.4",
+        "remark-2.5"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Forcing integration by parts",
+      "members": [
+        "proposition-3.1",
+        "proposition-3.2"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "First-meeting estimates",
+      "members": [
+        "lemma-4.1",
+        "lemma-4.2",
+        "lemma-4.3",
+        "lemma-4.4"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-2.1",
+      "label": "Theorem 2.1",
+      "title": "White-noise invariance and pinned Brownian heights",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Sealed pinned-height path-law invariance, with the initial Brownian path and forcing independent. The Burgers derivative interpretation is explained in the guide.",
+        "links": [
+          {
+            "label": "Pinned-height law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K18MainTheorem/BrownianNormalizedSuperpositionIdentDistrib.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-2.2",
+      "label": "Proposition 2.2",
+      "title": "Integration by parts for KPZ",
+      "coverage": {
+        "status": "supporting",
+        "scope": "The proof uses the matched-mollifier approximate Stein identity and takes the limit on the pinned-height pairing. The full standalone white-noise identity for the paper's smooth initial-data class has not been separately matched.",
+        "links": [
+          {
+            "label": "Approximate Stein identity",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K7BApproximateStein"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-2.3",
+      "label": "Proposition 2.3",
+      "title": "Initial-noise integration by parts",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Gaussian integration by parts in the initial noise is represented by the initial-slope identity and normalization cancellation for the mollified model.",
+        "links": [
+          {
+            "label": "Initial-slope identity",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K6InitialSlope"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.4",
+      "label": "Remark 2.4",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "The identity for an equilibrium solution perturbed by a smooth deterministic profile has not been assessed as a standalone target.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-2.5",
+      "label": "Remark 2.5",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "The two-replica explanation motivates the covariance computation. The formal proof uses the exact Gaussian integration-by-parts operations recorded in the guide.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-3.1",
+      "label": "Proposition 3.1",
+      "title": "Integration by parts for mollified forcing",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Forcing integration by parts is available with the path sections and measurable weight hypotheses of the mollified model.",
+        "links": [
+          {
+            "label": "Forcing identity",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K5Forcing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.2",
+      "label": "Proposition 3.2",
+      "title": "Normalized first-meeting error",
+      "coverage": {
+        "status": "supporting",
+        "scope": "The normalized two-path first-meeting error bound is available with the formal envelope and cutoff conditions. The exact correspondence of constants and mollifier conventions remains to be checked against the public proposition.",
+        "links": [
+          {
+            "label": "Normalized error bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K13NormalizedError/NormalizedErrorBound.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.1",
+      "label": "Lemma 4.1",
+      "title": "Inverse moments",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Inverse-moment and bridge-disintegration estimates supply control of the two random normalization factors used in the normalized error proof.",
+        "links": [
+          {
+            "label": "Inverse moments",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K12CSuperpositionInverse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.2",
+      "label": "Lemma 4.2",
+      "title": "Four-path second moment",
+      "coverage": {
+        "status": "supporting",
+        "scope": "The four-path representation of the squared error numerator is available under the formal path-weight integrability hypotheses.",
+        "links": [
+          {
+            "label": "Second moment",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K9BSecondMoment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.3",
+      "label": "Lemma 4.3",
+      "title": "Gibbs path identity",
+      "coverage": {
+        "status": "supporting",
+        "scope": "The stopped-product identity and occupation bounds implement the Gibbs path step of the repaired argument. The full scope of the source lemma remains to be compared with these interfaces.",
+        "links": [
+          {
+            "label": "Gibbs path identity",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K10Gibbs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.4",
+      "label": "Lemma 4.4",
+      "title": "Heat-potential and drift estimates",
+      "coverage": {
+        "status": "supporting",
+        "scope": "The finite-horizon heat-potential gradient control and uniform drift bound are available. Their cutoff and growth assumptions are stated in the Lean declarations.",
+        "links": [
+          {
+            "label": "Drift estimates",
+            "url": "https://github.com/cjanjigi/KPZ/tree/83ea99685e3882836ca01efc9af37edb7784da4f/KPZInvariance/Frozen/BI/K11BDriftUniform"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "proposition-2.2",
+      "to": "theorem-2.1",
+      "evidence": "2.1, proof"
+    },
+    {
+      "from": "proposition-2.3",
+      "to": "theorem-2.1",
+      "evidence": "2.1, proof"
+    },
+    {
+      "from": "proposition-3.1",
+      "to": "proposition-2.2",
+      "evidence": "2.2, proof"
+    },
+    {
+      "from": "proposition-3.2",
+      "to": "proposition-2.2",
+      "evidence": "2.2, proof"
+    },
+    {
+      "from": "lemma-4.1",
+      "to": "proposition-3.2",
+      "evidence": "3.2, proof"
+    },
+    {
+      "from": "lemma-4.2",
+      "to": "proposition-3.2",
+      "evidence": "3.2, proof"
+    },
+    {
+      "from": "lemma-4.3",
+      "to": "proposition-3.2",
+      "evidence": "3.2, proof"
+    },
+    {
+      "from": "lemma-4.4",
+      "to": "proposition-3.2",
+      "evidence": "3.2, proof"
+    }
+  ]
+}

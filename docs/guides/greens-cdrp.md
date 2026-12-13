@@ -2,7 +2,7 @@
 
 Tom Alberts, Christopher Janjigian, Firas Rassoul-Agha, and Timo Seppäläinen. [arXiv:2208.11255v3](https://arxiv.org/html/2208.11255v3)
 
-[Paper coverage](../coverage/greens-cdrp.md) · [Frozen declarations](../coverage/greens-cdrp-declarations.md) · [Notation](../notation.md)
+[Interactive map](../paper-map.html?paper=greens-cdrp) · [Paper coverage](../coverage/greens-cdrp.md) · [Frozen declarations](../coverage/greens-cdrp-declarations.md) · [Notation](../notation.md)
 
 ## Main results
 

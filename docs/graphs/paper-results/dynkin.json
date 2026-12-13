@@ -1,0 +1,368 @@
+{
+  "slug": "dynkin",
+  "title": "Sufficient statistics and extreme points",
+  "authors": [
+    "E. B. Dynkin"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/dynkin.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/dynkin.md",
+  "clusters": [
+    {
+      "id": "section-2",
+      "title": "Convex measurable spaces",
+      "members": [
+        "2.1-2.4"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "H-sufficiency",
+      "members": [
+        "theorem-3.1",
+        "theorem-3.2",
+        "lemma-3.1",
+        "theorem-3.3",
+        "theorem-3.4",
+        "3.5"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Limits of kernels",
+      "members": [
+        "4.1-4.4-and-lemma-4.1",
+        "lemma-4.2-and-its-corollary"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Gibbs states",
+      "members": [
+        "theorem-5.1"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "Shift laws",
+      "members": [
+        "lemma-6.1-and-its-corollary",
+        "theorem-6.1-and-the-group-remark",
+        "theorems-6.2-6.3"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "Symmetric laws",
+      "members": [
+        "7-and-theorem-7.1"
+      ]
+    },
+    {
+      "id": "section-other",
+      "title": "Further results",
+      "members": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "id": "section-9",
+      "title": "Markov laws",
+      "members": [
+        "theorem-9.1"
+      ]
+    },
+    {
+      "id": "section-11",
+      "title": "Excessive measures",
+      "members": [
+        "11-and-theorem-11.1"
+      ]
+    },
+    {
+      "id": "section-12",
+      "title": "Stationary laws",
+      "members": [
+        "theorem-12.1-and-12.2",
+        "12.3-and-theorems-12.2-12.3"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "2.1-2.4",
+      "label": "§§2.1–2.4",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Core definitions for barycentres, convex classes, extreme points, simplexes and measure-class field equivalence. For the all-probabilities examples, the point-mass and simplex direction uses countable generation, with more general zero–one probability statements available separately.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.1",
+      "label": "Theorem 3.1",
+      "title": "",
+      "coverage": {
+        "status": "certified",
+        "scope": "H-sufficient decomposition with extreme support, uniqueness and a criterion for extremality.",
+        "links": [
+          {
+            "label": "Decomposition of H-sufficient laws",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/Decomposition/DecompositionOfHsufficient.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.2",
+      "label": "Theorem 3.2",
+      "title": "",
+      "coverage": {
+        "status": "certified",
+        "scope": "Equivalence with the field of events that are zero–one under all extreme laws, given H-sufficiency.",
+        "links": [
+          {
+            "label": "Characterization of the H-sufficient field",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/SufficientField/HsufficientIffEquivalentExtremeZeroOneField.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.1",
+      "label": "Lemma 3.1",
+      "title": "",
+      "coverage": {
+        "status": "certified",
+        "scope": "The invariant-field pullout and conditional-expectation identities.",
+        "links": [
+          {
+            "label": "Invariant-field conditional expectations",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/KernelInvariance/InvariantFieldPreservesConditionalExpectations.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.3",
+      "label": "Theorem 3.3",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Averaging-kernel characterization, with an explicit common measurable full set in the forward direction.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.4",
+      "label": "Theorem 3.4",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Finite and countable kernel families and measurable real-parameter Markov semigroups and groups. The general group remark was outside the campaign.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.5",
+      "label": "§3.5",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "General composition of sufficient statistics deferred.",
+        "links": []
+      }
+    },
+    {
+      "id": "4.1-4.4-and-lemma-4.1",
+      "label": "§§4.1–4.4 and Lemma 4.1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Support systems, asymptotic sufficiency and sufficient limit kernel. A standard Borel specialization supplies support systems for the applications.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-4.2-and-its-corollary",
+      "label": "Lemma 4.2 and its corollary",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "The general alternating-conditional-expectation argument and countable intersection were deferred.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-5.1",
+      "label": "Theorem 5.1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Tail H-sufficiency and asymptotic cutoff kernels for specifications with a countable cofinal family. Unique extremal Gibbs mixtures and the tail-triviality criterion are companion results.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-6.1-and-its-corollary",
+      "label": "Lemma 6.1 and its corollary",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Cesàro orbit kernels for one shift, with sufficient-field and invariant-law decomposition applications.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-6.1-and-the-group-remark",
+      "label": "Theorem 6.1 and the group remark",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Countable-group and locally compact group extensions are outside the finished scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorems-6.2-6.3",
+      "label": "Theorems 6.2–6.3",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Weighted shifts and cone fixed points are outside the selected scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "7-and-theorem-7.1",
+      "label": "§7 and Theorem 7.1",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Symmetric laws and their exchangeable decompositions were deferred.",
+        "links": []
+      }
+    },
+    {
+      "id": "8",
+      "label": "§8",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Stochastic fields and interaction potentials were deferred.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-9.1",
+      "label": "Theorem 9.1",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Countable-index Markov law and initial-germ results. Arbitrary-index extensions were deferred.",
+        "links": []
+      }
+    },
+    {
+      "id": "10",
+      "label": "§10",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Entrance and exit law theory is outside the selected scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "11-and-theorem-11.1",
+      "label": "§11 and Theorem 11.1",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Excessive measures, random birth and death, and their decomposition are outside the selected scope.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-12.1-and-12.2",
+      "label": "Theorem 12.1 and §12.2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Discrete-time stationary Markov decomposition, and real-time and continuous-path forms via the rational skeleton. See the guide for exact source and Lean assumptions.",
+        "links": []
+      }
+    },
+    {
+      "id": "12.3-and-theorems-12.2-12.3",
+      "label": "§12.3 and Theorems 12.2–12.3",
+      "title": "",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Stationary excessive functions are outside the selected scope.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "theorem-3.1",
+      "to": "theorem-3.2",
+      "evidence": "Theorem 3.2, proof"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "theorem-3.4",
+      "evidence": "Theorem 3.4, proof"
+    },
+    {
+      "from": "4.1-4.4-and-lemma-4.1",
+      "to": "theorem-5.1",
+      "evidence": "Theorem 5.1, proof"
+    },
+    {
+      "from": "theorem-3.4",
+      "to": "theorem-5.1",
+      "evidence": "Theorem 5.1, proof"
+    },
+    {
+      "from": "4.1-4.4-and-lemma-4.1",
+      "to": "lemma-6.1-and-its-corollary",
+      "evidence": "Lemma 6.1 and its corollary, proof"
+    },
+    {
+      "from": "theorem-3.4",
+      "to": "lemma-6.1-and-its-corollary",
+      "evidence": "Lemma 6.1 and its corollary, proof"
+    },
+    {
+      "from": "lemma-6.1-and-its-corollary",
+      "to": "theorem-6.1-and-the-group-remark",
+      "evidence": "Theorem 6.1 and the group remark, proof"
+    },
+    {
+      "from": "lemma-4.2-and-its-corollary",
+      "to": "theorem-6.1-and-the-group-remark",
+      "evidence": "Theorem 6.1 and the group remark, proof"
+    },
+    {
+      "from": "theorem-5.1",
+      "to": "theorem-9.1",
+      "evidence": "Theorem 9.1, proof"
+    },
+    {
+      "from": "theorem-9.1",
+      "to": "theorem-12.1-and-12.2",
+      "evidence": "Theorem 12.1 and §12.2, proof"
+    },
+    {
+      "from": "lemma-6.1-and-its-corollary",
+      "to": "theorem-12.1-and-12.2",
+      "evidence": "Theorem 12.1 and §12.2, proof"
+    }
+  ]
+}

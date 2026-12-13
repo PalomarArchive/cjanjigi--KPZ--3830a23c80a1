@@ -1,0 +1,2476 @@
+{
+  "slug": "kpz-ergodicity",
+  "title": "Ergodicity and synchronization of the Kardar–Parisi–Zhang equation",
+  "authors": [
+    "Christopher Janjigian",
+    "Firas Rassoul-Agha",
+    "Timo Seppäläinen"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result.",
+    "Numbering follows the 12 May 2026 resubmission."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/kpz-ergodicity.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/kpz-ergodicity.md",
+  "clusters": [
+    {
+      "id": "section-1",
+      "title": "Introduction",
+      "members": [
+        "remark-1.1"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "Solutions of SHE and KPZ",
+      "members": [
+        "remark-2.1",
+        "theorem-2.2",
+        "remark-2.3"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Main results",
+      "members": [
+        "theorem-3.1",
+        "theorem-3.2",
+        "theorem-3.3",
+        "corollary-3.4",
+        "theorem-3.5",
+        "remark-3.6",
+        "remark-3.7",
+        "theorem-3.8",
+        "remark-3.9",
+        "corollary-3.10",
+        "remark-3.11",
+        "theorem-3.12",
+        "theorem-3.13",
+        "remark-3.14",
+        "theorem-3.15",
+        "theorem-3.16",
+        "corollary-3.17",
+        "remark-3.18",
+        "remark-3.19",
+        "definition-3.20",
+        "remark-3.21",
+        "lemma-3.22",
+        "theorem-3.23",
+        "corollary-3.24",
+        "remark-3.25",
+        "theorem-3.26",
+        "corollary-3.27",
+        "theorem-3.28",
+        "theorem-3.29",
+        "corollary-3.30",
+        "remark-3.31",
+        "theorem-3.32",
+        "lemma-3.33",
+        "remark-3.34",
+        "theorem-3.35",
+        "remark-3.36",
+        "remark-3.37",
+        "theorem-3.38",
+        "remark-3.39",
+        "remark-3.40",
+        "remark-3.41",
+        "remark-3.42"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Open problems",
+      "members": [
+        "problem-1",
+        "problem-2",
+        "problem-3",
+        "problem-4",
+        "problem-5",
+        "problem-6",
+        "problem-7",
+        "problem-8",
+        "problem-9"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Busemann construction",
+      "members": [
+        "proposition-5.1",
+        "proposition-5.2",
+        "lemma-5.3",
+        "lemma-5.4",
+        "lemma-5.5",
+        "lemma-5.6",
+        "lemma-5.7"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "Shape theorems",
+      "members": [
+        "lemma-6.1",
+        "proposition-6.2",
+        "lemma-6.3",
+        "remark-6.4",
+        "theorem-6.5",
+        "lemma-6.6",
+        "theorem-6.7",
+        "remark-6.8"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "Busemann limits",
+      "members": [
+        "remark-7.1",
+        "proposition-7.2",
+        "lemma-7.3",
+        "lemma-7.4",
+        "lemma-7.5",
+        "lemma-7.6"
+      ]
+    },
+    {
+      "id": "section-8",
+      "title": "Ergodicity and symmetries",
+      "members": [
+        "corollary-8.1",
+        "theorem-8.2"
+      ]
+    },
+    {
+      "id": "section-9",
+      "title": "Semi-infinite polymers",
+      "members": [
+        "theorem-9.1",
+        "remark-9.2",
+        "corollary-9.3",
+        "theorem-9.4",
+        "remark-9.5",
+        "remark-9.6",
+        "lemma-9.7",
+        "remark-9.8",
+        "remark-9.9",
+        "lemma-9.10"
+      ]
+    },
+    {
+      "id": "section-11",
+      "title": "Ergodic solutions",
+      "members": [
+        "lemma-11.1",
+        "remark-11.2",
+        "lemma-11.3",
+        "lemma-11.4",
+        "lemma-11.5",
+        "lemma-11.6",
+        "lemma-11.7",
+        "lemma-11.8"
+      ]
+    },
+    {
+      "id": "section-A",
+      "title": "Appendix A",
+      "members": [
+        "lemma-a.1",
+        "lemma-a.2",
+        "lemma-a.3",
+        "proposition-a.4",
+        "proposition-a.5"
+      ]
+    },
+    {
+      "id": "section-B",
+      "title": "Appendix B",
+      "members": [
+        "lemma-b.1"
+      ]
+    },
+    {
+      "id": "section-C",
+      "title": "Appendix C",
+      "members": [
+        "lemma-c.1",
+        "lemma-c.2",
+        "lemma-c.3",
+        "proposition-c.4"
+      ]
+    },
+    {
+      "id": "section-D",
+      "title": "Appendix D",
+      "members": [
+        "lemma-d.1",
+        "remark-d.2",
+        "lemma-d.3",
+        "lemma-d.4"
+      ]
+    },
+    {
+      "id": "section-E",
+      "title": "Appendix E",
+      "members": [
+        "lemma-e.1",
+        "lemma-e.2",
+        "proposition-e.3"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "remark-1.1",
+      "label": "Remark 1.1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-2.1",
+      "label": "Remark 2.1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-2.2",
+      "label": "Theorem 2.2",
+      "title": "Green-field evolution and its mild solution interface",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_green_physical_solution",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Evolution/ExistsGreenPhysicalSolution.lean#L35"
+          },
+          {
+            "label": "KPZErgodicity.greenSlab",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Green/GreenSlab.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.3",
+      "label": "Remark 2.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.green_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenShape/GreenShape.lean#L21"
+          },
+          {
+            "label": "KPZErgodicity.green_positive",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenGrid/GreenPositive.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.PositiveGreenFunction",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenGrid/PositiveGreenFunction.lean#L19"
+          },
+          {
+            "label": "KPZErgodicity.greenExpandingBox",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenShape/GreenExpandingBox.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.1",
+      "label": "Theorem 3.1",
+      "title": "Existence and simultaneous properties of the original-noise Busemann family",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished existence and original-noise properties. Supporting results are available.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_measurable_quotient_evolution",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovEvolution/ExistsMeasurableQuotientEvolution.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.compact_mass_explosion_absorbing",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovEvolution/CompactMassExplosionAbsorbing.lean#L41"
+          },
+          {
+            "label": "KPZErgodicity.exists_extended_probability_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExistsExtendedProbabilityLaw.lean#L57"
+          },
+          {
+            "label": "KPZErgodicity.extended_cocycle_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleShape/ExtendedCocycleShape.lean#L42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.2",
+      "label": "Theorem 3.2",
+      "title": "Busemann shift, reflection and shear covariance",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_shift_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/BusemannShiftCovariance.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.busemann_shift_joint_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/BusemannShiftJointLaw.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.busemann_reflection_covariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/BusemannReflectionCovariance.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.busemann_reflection_joint_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/BusemannReflectionJointLaw.lean#L30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.3",
+      "label": "Theorem 3.3",
+      "title": "Ordering and strict jumps of spatial Busemann increments",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_strict_edges",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StrictEdges/BusemannStrictEdges.lean#L28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-3.4",
+      "label": "Corollary 3.4",
+      "title": "Recovering the exceptional set from spatial increments",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exceptional_slopes_detection",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalSlopesDetection.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.normalizedBusemannSpatialProfile",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/NormalizedBusemannSpatialProfile.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.exceptionalProfileSlopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalProfileSlopes.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.exceptionalEdgeSlopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalEdgeSlopes.lean#L26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.5",
+      "label": "Theorem 3.5",
+      "title": "",
+      "summary": "Covariance, deterministic-slope avoidance and possible density of the exceptional set",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exceptional_slopes_properties",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalSlopesProperties.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.rational_busemann_jump_test",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/RationalBusemannJumpTest.lean#L26"
+          },
+          {
+            "label": "KPZErgodicity.exceptionalSlopeEvent",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalSlopeEvent.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.exceptionalEmptyEvent",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExceptionalSlopes/ExceptionalEmptyEvent.lean#L27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.6",
+      "label": "Remark 3.6",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.7",
+      "label": "Remark 3.7",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.8",
+      "label": "Theorem 3.8",
+      "title": "Log Green-function shape on expanding boxes",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed expanding-box conclusion for a supplied normalized Green field.",
+        "links": [
+          {
+            "label": "KPZErgodicity.normalized_green_rate_eq_neg_one_div_twenty_four",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Green/NormalizedGreenRateEqNegOneDivTwentyFour.lean#L22"
+          },
+          {
+            "label": "KPZErgodicity.green_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenShape/GreenShape.lean#L21"
+          },
+          {
+            "label": "KPZErgodicity.greenExpandingBox",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenShape/GreenExpandingBox.lean#L15"
+          },
+          {
+            "label": "KPZErgodicity.greenShapeLogError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenShape/GreenShapeLogError.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.9",
+      "label": "Remark 3.9",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "corollary-3.10",
+      "label": "Corollary 3.10",
+      "title": "Hopf–Lax homogenization",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.stochastic_homogenization",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Homogenization/StochasticHomogenization.lean#L24"
+          },
+          {
+            "label": "KPZErgodicity.HomogenizationPotential",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Homogenization/HomogenizationPotential.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.scaledPotential",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Homogenization/ScaledPotential.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.homogenizationInitialHeight",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Homogenization/HomogenizationInitialHeight.lean#L20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.11",
+      "label": "Remark 3.11",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.12",
+      "label": "Theorem 3.12",
+      "title": "Fixed-slope affine cocycle shape",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannShape.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.13",
+      "label": "Theorem 3.13",
+      "title": "Simultaneous spatial slope at both ends",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_anchored_spatial_growth",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannAnchoredSpatialGrowth.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.busemannAnchoredSpatialGrowthError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannAnchoredSpatialGrowthError.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.14",
+      "label": "Remark 3.14",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_corrector",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannCorrectorTheorem.lean#L36"
+          },
+          {
+            "label": "KPZErgodicity.busemannCorrector",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannCorrector.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.is_hopf_cole_corrector",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/IsHopfColeCorrector.lean#L24"
+          },
+          {
+            "label": "KPZErgodicity.correctorCompactError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/CorrectorCompactError.lean#L23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.15",
+      "label": "Theorem 3.15",
+      "title": "Local time and space Hölder regularity",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_locally_holder",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannRegularity/BusemannLocallyHolder.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.is_locally_holder_cocycle",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannRegularity/IsLocallyHolderCocycle.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.16",
+      "label": "Theorem 3.16",
+      "title": "Point-source ratio limit and cone bounds",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.point_busemann_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PointLimit/PointBusemannLimits.lean#L37"
+          },
+          {
+            "label": "KPZErgodicity.point_busemann_limit_fixed_slope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PointLimit/PointBusemannLimitFixedSlope.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.is_point_busemann_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PointLimit/IsPointBusemannLimit.lean#L32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-3.17",
+      "label": "Corollary 3.17",
+      "title": "Fixed-slope point-source ratio limit",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. The result takes a supplied original-noise Busemann field on the canonical noise space.",
+        "links": [
+          {
+            "label": "KPZErgodicity.point_busemann_limit_fixed_slope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PointLimit/PointBusemannLimitFixedSlope.lean#L33"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.18",
+      "label": "Remark 3.18",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.19",
+      "label": "Remark 3.19",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "definition-3.20",
+      "label": "Definition 3.20",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.eventually_slice_mem_icm_of_mem_initial_data_class",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticData/EventuallySliceMemIcmOfMemInitialDataClass.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.stationary_datum_mem_initial_data_class_of_locally_bounded_above_log",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticData/StationaryDatumMemInitialDataClassOfLocallyBoundedAboveLog.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.NegativeReal",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/InitialData/NegativeReal.lean#L13"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.NonpositiveTime",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/InitialData/NonpositiveTime.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.21",
+      "label": "Remark 3.21",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-3.22",
+      "label": "Lemma 3.22",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Supporting proofs and unfinished statements.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixC.stationary_datum_mem_initial_data_class_iff",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/InitialData/StationaryDatumMemInitialDataClassIff.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.stationary_datum_mem_initial_data_class_of_locally_bounded_above_log",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticData/StationaryDatumMemInitialDataClassOfLocallyBoundedAboveLog.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.static_busemann_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticLimit/StaticBusemannLimits.lean#L36"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.PositiveReal",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/InitialData/PositiveReal.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.23",
+      "label": "Theorem 3.23",
+      "title": "Line-source ratios and pullback convergence",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.line_busemann_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineLimit/LineBusemannLimits.lean#L35"
+          },
+          {
+            "label": "KPZErgodicity.line_busemann_limit_fixed_slope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineLimit/LineBusemannLimitFixedSlope.lean#L31"
+          },
+          {
+            "label": "KPZErgodicity.static_busemann_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticLimit/StaticBusemannLimits.lean#L36"
+          },
+          {
+            "label": "KPZErgodicity.is_line_busemann_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineLimit/IsLineBusemannLimit.lean#L30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-3.24",
+      "label": "Corollary 3.24",
+      "title": "Fixed-slope line-source limit",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.line_busemann_limit_fixed_slope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineLimit/LineBusemannLimitFixedSlope.lean#L31"
+          },
+          {
+            "label": "KPZErgodicity.static_busemann_limit_fixed_slope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticLimit/StaticBusemannLimitFixedSlope.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.25",
+      "label": "Remark 3.25",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.26",
+      "label": "Theorem 3.26",
+      "title": "Stationary and ergodic laws on the scalar quotient",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Partial. Scalar Brownian invariance and total ergodicity are sealed. Full classification remains unfinished.",
+        "links": [
+          {
+            "label": "KPZErgodicity.brownian_scalar_stationary_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryScalar/BrownianScalarStationaryTotallyErgodic.lean#L49"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_scalar_classification",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ScalarClassification/ErgodicScalarClassification.lean#L50"
+          },
+          {
+            "label": "KPZErgodicity.singletonClassLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryScalar/SingletonClassLaw.lean#L36"
+          },
+          {
+            "label": "KPZErgodicity.brownianProfileDomain",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryScalar/BrownianProfileDomain.lean#L35"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-3.27",
+      "label": "Corollary 3.27",
+      "title": "Scalar invariant-law classification",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Classification remains unfinished.",
+        "links": [
+          {
+            "label": "KPZErgodicity.ergodic_scalar_eq_brownian_of_equal_slopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ScalarClassification/ErgodicScalarEqBrownianOfEqualSlopes.lean#L49"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_scalar_eq_brownian_of_spatial_invariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ScalarClassification/ErgodicScalarEqBrownianOfSpatialInvariance.lean#L50"
+          },
+          {
+            "label": "KPZErgodicity.radonSpatialShift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ScalarClassification/RadonSpatialShift.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.is_class_spatial_shift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ScalarClassification/IsClassSpatialShift.lean#L42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.28",
+      "label": "Theorem 3.28",
+      "title": "Stationary coupled scalar laws",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Supporting proofs and unfinished statements.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_tuple_stationary_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryTuple/BusemannTupleStationaryTotallyErgodic.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.busemann_tuple_cut_product_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryTuple/BusemannTupleCutProductLaw.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.busemann_tuple_initial_stationary_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TupleClassification/BusemannTupleInitialStationaryTotallyErgodic.lean#L52"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_tuple_classification",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TupleClassification/ErgodicTupleClassification.lean#L52"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.29",
+      "label": "Theorem 3.29",
+      "title": "Classification for the quotient height flow",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Height-space classification remains unfinished.",
+        "links": [
+          {
+            "label": "KPZErgodicity.brownian_height_stationary_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/BrownianHeightStationaryTotallyErgodic.lean#L35"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_height_classification",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/ErgodicHeightClassification.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.brownianHeightLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/BrownianHeightLaw.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.is_ergodic_height_initial",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/IsErgodicHeightInitial.lean#L30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-3.30",
+      "label": "Corollary 3.30",
+      "title": "Extremal KPZ height laws",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.ergodic_height_eq_brownian_of_equal_slopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/ErgodicHeightEqBrownianOfEqualSlopes.lean#L35"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_height_eq_brownian_of_spatial_invariance",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/ErgodicHeightEqBrownianOfSpatialInvariance.lean#L36"
+          },
+          {
+            "label": "KPZErgodicity.is_height_spatially_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/IsHeightSpatiallyInvariant.lean#L30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.31",
+      "label": "Remark 3.31",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.32",
+      "label": "Theorem 3.32",
+      "title": "Joint height invariance and ergodicity",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_height_tuple_stationary_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightTuple/BusemannHeightTupleStationaryTotallyErgodic.lean#L52"
+          },
+          {
+            "label": "KPZErgodicity.ergodic_height_tuple_classification",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightTuple/ErgodicHeightTupleClassification.lean#L49"
+          },
+          {
+            "label": "KPZErgodicity.has_height_slopes",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightClassification/HasHeightSlopes.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.HeightTuple",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/HeightTuple/HeightTuple.lean#L36"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.33",
+      "label": "Lemma 3.33",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.invariant_eternal_correspondence",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/EternalSolution/InvariantEternalCorrespondence.lean#L15"
+          },
+          {
+            "label": "KPZErgodicity.eternal_correspondence_formula",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/EternalSolution/EternalCorrespondenceFormula.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.eternal_correspondence_shifted_restarts",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/EternalSolution/EternalCorrespondenceShiftedRestarts.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.NormalizedEternalPath",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/EternalSolution/NormalizedEternalPath.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-3.34",
+      "label": "Remark 3.34",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.35",
+      "label": "Theorem 3.35",
+      "title": "Fixed-slope pullback synchronization",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.36",
+      "label": "Remark 3.36",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.37",
+      "label": "Remark 3.37",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.38",
+      "label": "Theorem 3.38",
+      "title": "Simultaneous synchronization and its scope",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Full simultaneous synchronization has yet to be certified.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.39",
+      "label": "Remark 3.39",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.40",
+      "label": "Remark 3.40",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.41",
+      "label": "Remark 3.41",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-3.42",
+      "label": "Remark 3.42",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-1",
+      "label": "Problem 1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-2",
+      "label": "Problem 2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-3",
+      "label": "Problem 3",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-4",
+      "label": "Problem 4",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-5",
+      "label": "Problem 5",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-6",
+      "label": "Problem 6",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-7",
+      "label": "Problem 7",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-8",
+      "label": "Problem 8",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "problem-9",
+      "label": "Problem 9",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Open problem in the source.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-5.1",
+      "label": "Proposition 5.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_extended_probability_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExistsExtendedProbabilityLaw.lean#L57"
+          },
+          {
+            "label": "KPZErgodicity.extendedNullSigma",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExtendedNullSigma.lean#L39"
+          },
+          {
+            "label": "KPZErgodicity.extendedNoiseBand",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExtendedNoiseBand.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.extendedAugmentedBand",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExtendedAugmentedBand.lean#L38"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-5.2",
+      "label": "Proposition 5.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_signed_busemann_extension",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedBusemann/ExistsSignedBusemannExtension.lean#L77"
+          },
+          {
+            "label": "KPZErgodicity.BusemannSign",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SignedCocycle/BusemannSign.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.SignedCocycle",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SignedCocycle/SignedCocycle.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.signedCocycleSigma",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SignedCocycle/SignedCocycleSigma.lean#L29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.3",
+      "label": "Lemma 5.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.finite_start_increments_mono",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianStart/FiniteStartIncrementsMono.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.icm_dirac_polymer_stoch_mono_ae",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/FinitePolymer/IcmDiracPolymerStochMonoAe.lean#L21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.4",
+      "label": "Lemma 5.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.finite_start_normalized_restart",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianRestart/FiniteStartNormalizedRestart.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.finite_start_joint_future_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianRestart/FiniteStartJointFutureLaw.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.finite_start_spatial_brownian_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianRestart/FiniteStartSpatialBrownianLaw.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.BrownianFuturePoint",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianStart/BrownianFuturePoint.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.5",
+      "label": "Lemma 5.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.finite_start_law_measurable",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianRestart/FiniteStartLawMeasurable.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.exists_extended_cesaro_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CesaroLaw/ExistsExtendedCesaroLimit.lean#L39"
+          },
+          {
+            "label": "KPZErgodicity.exists_extended_probability_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExistsExtendedProbabilityLaw.lean#L57"
+          },
+          {
+            "label": "KPZErgodicity.FiniteStartLawSpace",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianRestart/FiniteStartLawSpace.lean#L27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.6",
+      "label": "Lemma 5.6",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_extended_probability_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExistsExtendedProbabilityLaw.lean#L57"
+          },
+          {
+            "label": "KPZErgodicity.FutureGreenCocycle",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/FutureGreenCocycle.lean#L37"
+          },
+          {
+            "label": "KPZErgodicity.extendedFuturePair",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/ExtendedFuturePair.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.futurePairSpatialTranslation",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLaw/FuturePairSpatialTranslation.lean#L36"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.7",
+      "label": "Lemma 5.7",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_signed_busemann_extension",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedBusemann/ExistsSignedBusemannExtension.lean#L77"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-6.1",
+      "label": "Lemma 6.1",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Supporting proofs and unfinished statements.",
+        "links": [
+          {
+            "label": "KPZErgodicity.normalized_green_rate_eq_neg_one_div_twenty_four",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/Green/NormalizedGreenRateEqNegOneDivTwentyFour.lean#L22"
+          },
+          {
+            "label": "KPZErgodicity.green_grid_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenGrid/GreenGridShape.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.green_grid_spatial_oscillation_tail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenGridLocalInput/GreenGridSpatialOscillationTail.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.green_grid_no_accumulation",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenGrid/GreenGridNoAccumulation.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-6.2",
+      "label": "Proposition 6.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.extended_cocycle_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleShape/ExtendedCocycleShape.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.cocycleTimeSlope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleDrift/CocycleTimeSlope.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.cocycleExpandingBox",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleShape/CocycleExpandingBox.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.cocycleShapeError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleShape/CocycleShapeError.lean#L34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-6.3",
+      "label": "Lemma 6.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.conditional_time_drift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleDrift/ConditionalTimeDrift.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.cocycleTimeSlope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleDrift/CocycleTimeSlope.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.cocycleTimeEdge",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleDrift/CocycleTimeEdge.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.cocycleTimeInvariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleDrift/CocycleTimeInvariant.lean#L36"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-6.4",
+      "label": "Remark 6.4",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-6.5",
+      "label": "Theorem 6.5",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.extended_cocycle_growth",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleGrowth/ExtendedCocycleGrowth.lean#L43"
+          },
+          {
+            "label": "KPZErgodicity.busemann_anchored_spatial_growth",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannShape/BusemannAnchoredSpatialGrowth.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.cocycleSpatialError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleGrowth/CocycleSpatialError.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.cocycleRemoteWindowError",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CocycleGrowth/CocycleRemoteWindowError.lean#L34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-6.6",
+      "label": "Lemma 6.6",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.tilted_integral_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TiltedIntegralShape/TiltedIntegralShape.lean#L28"
+          },
+          {
+            "label": "KPZErgodicity.VelocityInterval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TiltedIntegralShape/VelocityIntervalType.lean#L23"
+          },
+          {
+            "label": "KPZErgodicity.velocityInterval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TiltedIntegralShape/VelocityInterval.lean#L24"
+          },
+          {
+            "label": "KPZErgodicity.velocitySourceInterval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/TiltedIntegralShape/VelocitySourceInterval.lean#L25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-6.7",
+      "label": "Theorem 6.7",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_integral_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannIntegralShape/BusemannIntegralShape.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.busemannVelocityIntegrand",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannIntegralShape/BusemannVelocityIntegrand.lean#L34"
+          },
+          {
+            "label": "KPZErgodicity.is_busemann_velocity_integral",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannIntegralShape/IsBusemannVelocityIntegral.lean#L36"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-6.8",
+      "label": "Remark 6.8",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-7.1",
+      "label": "Remark 7.1",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-7.2",
+      "label": "Proposition 7.2",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Supporting proofs and unfinished statements.",
+        "links": [
+          {
+            "label": "KPZErgodicity.eventually_slice_mem_icm_of_mem_initial_data_class",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticData/EventuallySliceMemIcmOfMemInitialDataClass.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.extended_point_cone_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedPointLimit/ExtendedPointConeBounds.lean#L38"
+          },
+          {
+            "label": "KPZErgodicity.extended_point_ratio_limit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedPointLimit/ExtendedPointRatioLimit.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.extended_ratio_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/ExtendedLineLimit/ExtendedRatioLimits.lean#L44"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-7.3",
+      "label": "Lemma 7.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.same_time_flank_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SameTimeBounds/SameTimeFlankBounds.lean#L33"
+          },
+          {
+            "label": "KPZErgodicity.is_point_source_ratio",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SameTimeBounds/IsPointSourceRatio.lean#L26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-7.4",
+      "label": "Lemma 7.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.recovery_integrals_continuous",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/RecoveryIntegralsContinuous.lean#L39"
+          },
+          {
+            "label": "KPZErgodicity.RecoveryEndpoint",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/RecoveryEndpoint.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.RecoveryCutoff",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/RecoveryCutoff.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.is_right_recovery_integral",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/IsRightRecoveryIntegral.lean#L31"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-7.5",
+      "label": "Lemma 7.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.cross_time_flank_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/CrossTimeBounds/CrossTimeFlankBounds.lean#L35"
+          },
+          {
+            "label": "KPZErgodicity.is_point_source_ratio",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SameTimeBounds/IsPointSourceRatio.lean#L26"
+          },
+          {
+            "label": "KPZErgodicity.recoveryEndpointCompact",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/RecoveryEndpointCompact.lean#L28"
+          },
+          {
+            "label": "KPZErgodicity.is_right_recovery_fraction",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/RecoveryIntegrals/IsRightRecoveryFraction.lean#L32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-7.6",
+      "label": "Lemma 7.6",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.line_source_spatial_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineSpatialBounds/LineSourceSpatialBounds.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.lineSpatialBoundMultiplier",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/LineSpatialBounds/LineSpatialBoundMultiplier.lean#L26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-8.1",
+      "label": "Corollary 8.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.exists_original_noise_busemann",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenReconstruction/ExistsOriginalNoiseBusemann.lean#L26"
+          },
+          {
+            "label": "KPZErgodicity.original_noise_busemann_ae_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenReconstruction/OriginalNoiseBusemannAeUnique.lean#L26"
+          },
+          {
+            "label": "KPZErgodicity.RationalGreenEndpoint",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenReconstruction/RationalGreenEndpoint.lean#L22"
+          },
+          {
+            "label": "KPZErgodicity.CountableGreenReadout",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GreenReconstruction/CountableGreenReadoutType.lean#L23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-8.2",
+      "label": "Theorem 8.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_totally_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannErgodicity/BusemannTotallyErgodic.lean#L31"
+          },
+          {
+            "label": "KPZErgodicity.busemann_shift_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannErgodicity/BusemannShiftErgodic.lean#L31"
+          },
+          {
+            "label": "KPZErgodicity.signedCocycleShift",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/SignedCocycleShift.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.busemannLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BusemannCovariance/BusemannLaw.lean#L26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-9.1",
+      "label": "Theorem 9.1",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Supporting proofs and unfinished statements.",
+        "links": [
+          {
+            "label": "KPZErgodicity.eventually_slice_mem_icm_of_mem_initial_data_class",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StaticData/EventuallySliceMemIcmOfMemInitialDataClass.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.backward_polymer_exists_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BackwardPolymer/BackwardPolymerExistsUnique.lean#L37"
+          },
+          {
+            "label": "KPZErgodicity.backward_polymer_window_characterization",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BackwardPolymer/BackwardPolymerWindowCharacterization.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.backward_polymer_thermodynamic_limits",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerLimits/BackwardPolymerThermodynamicLimits.lean#L43"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-9.2",
+      "label": "Remark 9.2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "corollary-9.3",
+      "label": "Corollary 9.3",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-9.4",
+      "label": "Theorem 9.4",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.backward_polymer_hyperbolicity",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerTail/BackwardPolymerHyperbolicity.lean#L46"
+          },
+          {
+            "label": "KPZErgodicity.BackwardPolymerFamily",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerTail/BackwardPolymerFamily.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.backwardPolymerPast",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerTail/BackwardPolymerPast.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.backwardPolymerPastLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerTail/BackwardPolymerPastLaw.lean#L28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-9.5",
+      "label": "Remark 9.5",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-9.6",
+      "label": "Remark 9.6",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-9.7",
+      "label": "Lemma 9.7",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.backward_polymer_finite_dimensional_ldp",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerDeviations/BackwardPolymerFiniteDimensionalLdp.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.PolymerDeviationMesh",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerDeviations/PolymerDeviationMesh.lean#L26"
+          },
+          {
+            "label": "KPZErgodicity.polymerDeviationRate",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerDeviations/PolymerDeviationRate.lean#L27"
+          },
+          {
+            "label": "KPZErgodicity.PolymerDeviationScale",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerDeviations/PolymerDeviationScale.lean#L27"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-9.8",
+      "label": "Remark 9.8",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "remark-9.9",
+      "label": "Remark 9.9",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-9.10",
+      "label": "Lemma 9.10",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.backward_polymer_stochastic_order",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerOrder/BackwardPolymerStochasticOrder.lean#L39"
+          },
+          {
+            "label": "KPZErgodicity.is_backward_polymer_coordinate_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerOrder/IsBackwardPolymerCoordinateLaw.lean#L31"
+          },
+          {
+            "label": "KPZErgodicity.increasing_borel_backward_path_test",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerOrder/IncreasingBorelBackwardPathTest.lean#L28"
+          },
+          {
+            "label": "KPZErgodicity.backward_polymer_stoch_le",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/PolymerOrder/BackwardPolymerStochLe.lean#L30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.1",
+      "label": "Lemma 11.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.she_markov_laws",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovLaws/SheMarkovLaws.lean#L51"
+          },
+          {
+            "label": "KPZErgodicity.quotientPathLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovEvolution/QuotientPathLaw.lean#L38"
+          },
+          {
+            "label": "KPZErgodicity.quotientPathPast",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovLaws/QuotientPathPast.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.is_quotient_markov_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/MarkovLaws/IsQuotientMarkovLaw.lean#L42"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-11.2",
+      "label": "Remark 11.2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-11.3",
+      "label": "Lemma 11.3",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.generic_polymer_finite_speed",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/GenericSpeed/GenericPolymerFiniteSpeed.lean#L32"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.4",
+      "label": "Lemma 11.4",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.generic_speed_law_properties",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SpeedMixture/GenericSpeedLawProperties.lean#L42"
+          },
+          {
+            "label": "KPZErgodicity.generic_speed_mixture_bounds",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SpeedMixture/GenericSpeedMixtureBounds.lean#L53"
+          },
+          {
+            "label": "KPZErgodicity.generic_speed_essential_endpoints",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SpeedMixture/GenericSpeedEssentialEndpoints.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.genericSpeedPushforward",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SpeedMixture/GenericSpeedPushforward.lean#L33"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.5",
+      "label": "Lemma 11.5",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.busemann_one_sided_envelope_exists",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianEnvelope/BusemannOneSidedEnvelopeExists.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.busemann_one_sided_envelope",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/BrownianEnvelope/BusemannOneSidedEnvelope.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.6",
+      "label": "Lemma 11.6",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.generic_spatial_increment_diverges_of_unbounded_speed_support",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/UnboundedSpeedSupport/GenericSpatialIncrementDivergesOfUnboundedSpeedSupport.lean#L40"
+          },
+          {
+            "label": "KPZErgodicity.has_unbounded_right_speed_support",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/UnboundedSpeedSupport/HasUnboundedRightSpeedSupport.lean#L32"
+          },
+          {
+            "label": "KPZErgodicity.GenericSpatialScalingTime",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/UnboundedSpeedSupport/GenericSpatialScalingTime.lean#L30"
+          },
+          {
+            "label": "KPZErgodicity.genericSpatialScalingFilter",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/UnboundedSpeedSupport/GenericSpatialScalingFilter.lean#L31"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.7",
+      "label": "Lemma 11.7",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.generic_polymer_deviations",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryPolymerDeviations/GenericPolymerDeviations.lean#L29"
+          },
+          {
+            "label": "KPZErgodicity.genericDeviationTimeFilter",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryPolymerDeviations/GenericDeviationTimeFilter.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.genericVelocityInterval",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryPolymerDeviations/GenericVelocityInterval.lean#L21"
+          },
+          {
+            "label": "KPZErgodicity.genericVelocityIntervalMass",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/StationaryPolymerDeviations/GenericVelocityIntervalMass.lean#L22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-11.8",
+      "label": "Lemma 11.8",
+      "title": "",
+      "coverage": {
+        "status": "unfinished",
+        "scope": "Unfinished statement in the snapshot.",
+        "links": [
+          {
+            "label": "KPZErgodicity.stationary_slopes_finite",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/FiniteSlopes/StationarySlopesFinite.lean#L24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-a.1",
+      "label": "Lemma A.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "HermiteSobolev.hermite_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteSchwartz.lean#L16"
+          },
+          {
+            "label": "HermiteSobolev.hermite_creation_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteCreationSchwartz.lean#L17"
+          },
+          {
+            "label": "HermiteSobolev.hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteHilbertBasis.lean#L18"
+          },
+          {
+            "label": "HermiteSobolev.plane_hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/PlaneHermiteHilbertBasis.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-a.2",
+      "label": "Lemma A.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "HermiteSobolev.hermite_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteSchwartz.lean#L16"
+          },
+          {
+            "label": "HermiteSobolev.hermite_creation_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteCreationSchwartz.lean#L17"
+          },
+          {
+            "label": "HermiteSobolev.hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteHilbertBasis.lean#L18"
+          },
+          {
+            "label": "HermiteSobolev.plane_hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/PlaneHermiteHilbertBasis.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-a.3",
+      "label": "Lemma A.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "HermiteSobolev.hermite_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteSchwartz.lean#L16"
+          },
+          {
+            "label": "HermiteSobolev.hermite_creation_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteCreationSchwartz.lean#L17"
+          },
+          {
+            "label": "HermiteSobolev.hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteHilbertBasis.lean#L18"
+          },
+          {
+            "label": "HermiteSobolev.plane_hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/PlaneHermiteHilbertBasis.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-a.4",
+      "label": "Proposition A.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "HermiteSobolev.hermite_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteSchwartz.lean#L16"
+          },
+          {
+            "label": "HermiteSobolev.hermite_creation_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteCreationSchwartz.lean#L17"
+          },
+          {
+            "label": "HermiteSobolev.hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteHilbertBasis.lean#L18"
+          },
+          {
+            "label": "HermiteSobolev.plane_hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/PlaneHermiteHilbertBasis.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-a.5",
+      "label": "Proposition A.5",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "HermiteSobolev.hermite_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteSchwartz.lean#L16"
+          },
+          {
+            "label": "HermiteSobolev.hermite_creation_schwartz",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteCreationSchwartz.lean#L17"
+          },
+          {
+            "label": "HermiteSobolev.hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/HermiteHilbertBasis.lean#L18"
+          },
+          {
+            "label": "HermiteSobolev.plane_hermite_hilbert_basis",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/HermiteSobolev/Frozen/Hermite/PlaneHermiteHilbertBasis.lean#L18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-b.1",
+      "label": "Lemma B.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixB.integrable_edges",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixB/IntegrableEdges.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.AppendixB.cocycle_shape",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixB/CocycleShape.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.AppendixB.Lattice",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixB/Lattice.lean#L14"
+          },
+          {
+            "label": "KPZErgodicity.AppendixB.Space",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixB/Space.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.1",
+      "label": "Lemma C.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixC.comparison_principle",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/ComparisonPrinciple.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.green_crossing",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/Main/SameTimeBounds/GreenCrossing.lean#L29"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.green",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Green.lean#L17"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.positive_finite_integral",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/PositiveFiniteIntegral.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.2",
+      "label": "Lemma C.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixC.total_variation_local_bound",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/TotalVariationLocalBound.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.variationNorm",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/VariationNorm.lean#L16"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.eventDifferenceSup",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/EventDifferenceSup.lean#L16"
+          },
+          {
+            "label": "KPZErgodicity.AppendixC.densityDeficit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/DensityDeficit.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-c.3",
+      "label": "Lemma C.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixCExtension.conditional_cocycle_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/ConditionalCocycleLaw.lean#L23"
+          },
+          {
+            "label": "KPZErgodicity.AppendixCExtension.shiftedProbability",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/ShiftedProbability.lean#L13"
+          },
+          {
+            "label": "KPZErgodicity.AppendixCExtension.IsBoundedBorelTest",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/IsBoundedBorelTest.lean#L17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-c.4",
+      "label": "Proposition C.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixCExtension.exists_unique_extension",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/ExistsUniqueExtension.lean#L20"
+          },
+          {
+            "label": "KPZErgodicity.AppendixCExtension.extension_ergodic",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/ExtensionErgodic.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixCExtension.restrictS",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/RestrictS.lean#L14"
+          },
+          {
+            "label": "KPZErgodicity.AppendixCExtension.IsExtension",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixC/Extension/IsExtension.lean#L14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-d.1",
+      "label": "Lemma D.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixD.full_support_complete_separable_metric",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/LemSubspace.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.fullSupportTopology",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/FullSupportTopology.lean#L15"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.dFullSupport",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/DFullSupport.lean#L16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-d.2",
+      "label": "Remark D.2",
+      "title": "",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "lemma-d.3",
+      "label": "Lemma D.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixD.quotient_polish_and_pullback_metric",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/LemQuotient.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.RadonQuotient",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/RadonQuotient.lean#L13"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.quotientProjection",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/QuotientProjection.lean#L13"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.radonQuotientTopology",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/RadonQuotientTopology.lean#L15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-d.4",
+      "label": "Lemma D.4",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixD.cicm_metric_adapter",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/CicmMetricAdapter.lean#L21"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.positive_continuous_density_borel",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/PositiveContinuousDensityBorel.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixD.positiveContinuousDensityClass",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixD/PositiveContinuousDensityClass.lean#L14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-e.1",
+      "label": "Lemma E.1",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixE.markovian_lift_exists_unique",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/MarkovianLiftExistsUnique.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.stationary_of_markovian_invariant",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/StationaryOfMarkovianInvariant.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.Cocycle.evolveLaw",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/CocycleEvolveLaw.lean#L13"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.Cocycle.is_stationary",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/CocycleIsStationary.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-e.2",
+      "label": "Lemma E.2",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixE.invariant_graph_law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/InvariantGraphLaw.lean#L21"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.invariant_graph_eq_of_graphLaw_eq",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/InvariantGraphEqOfGraphLawEq.lean#L18"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.markovian_invariant_graph",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/MarkovianInvariantGraph.lean#L19"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.is_markovian_graph",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/IsMarkovianGraph.lean#L13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-e.3",
+      "label": "Proposition E.3",
+      "title": "",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Sealed declarations associated with this result.",
+        "links": [
+          {
+            "label": "KPZErgodicity.AppendixE.synchronization_implies_uniqueness_on",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/SynchronizationImpliesUniquenessOn.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.WhiteNoiseBase.has_sampled_visits_on_of_is_mixing_on",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/WhiteNoiseBaseHasSampledVisitsOnOfIsMixingOn.lean#L19"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.synchronization_implies_noise_measurable_uniqueness",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/SynchronizationImpliesNoiseMeasurableUniqueness.lean#L25"
+          },
+          {
+            "label": "KPZErgodicity.AppendixE.synchronization_implies_uniqueness",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/KPZErgodicity/Frozen/AppendixE/SynchronizationImpliesUniqueness.lean#L17"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "theorem-3.1",
+      "to": "theorem-3.5",
+      "evidence": "3.5, proof"
+    },
+    {
+      "from": "theorem-3.2",
+      "to": "theorem-3.5",
+      "evidence": "3.5, proof"
+    },
+    {
+      "from": "corollary-3.4",
+      "to": "theorem-3.5",
+      "evidence": "3.5, proof"
+    },
+    {
+      "from": "theorem-3.8",
+      "to": "corollary-3.10",
+      "evidence": "3.10, proof"
+    },
+    {
+      "from": "theorem-3.16",
+      "to": "corollary-3.17",
+      "evidence": "3.17, proof"
+    },
+    {
+      "from": "theorem-3.5",
+      "to": "corollary-3.17",
+      "evidence": "3.17, proof"
+    },
+    {
+      "from": "theorem-3.23",
+      "to": "corollary-3.24",
+      "evidence": "3.24, proof"
+    },
+    {
+      "from": "theorem-3.5",
+      "to": "corollary-3.24",
+      "evidence": "3.24, proof"
+    }
+  ]
+}

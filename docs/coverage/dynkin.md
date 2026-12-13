@@ -5,9 +5,9 @@
 | Paper result | Coverage |
 | --- | --- |
 | §§2.1–2.4 | Core definitions for barycentres, convex classes, extreme points, simplexes and measure-class field equivalence. For the all-probabilities examples, the point-mass and simplex direction uses countable generation, with more general zero–one probability statements available separately. |
-| Theorem 3.1 | H-sufficient decomposition with extreme support, uniqueness and a criterion for extremality. |
-| Theorem 3.2 | Equivalence with the field of events that are zero–one under all extreme laws, given H-sufficiency. |
-| Lemma 3.1 | The invariant-field pullout and conditional-expectation identities. |
+| Theorem 3.1 | H-sufficient decomposition with extreme support, uniqueness and a criterion for extremality. [Decomposition of H-sufficient laws](https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/Decomposition/DecompositionOfHsufficient.lean) |
+| Theorem 3.2 | Equivalence with the field of events that are zero–one under all extreme laws, given H-sufficiency. [Characterization of the H-sufficient field](https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/SufficientField/HsufficientIffEquivalentExtremeZeroOneField.lean) |
+| Lemma 3.1 | The invariant-field pullout and conditional-expectation identities. [Invariant-field conditional expectations](https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/ExtremeDecomposition/Frozen/Core/KernelInvariance/InvariantFieldPreservesConditionalExpectations.lean) |
 | Theorem 3.3 | Averaging-kernel characterization, with an explicit common measurable full set in the forward direction. |
 | Theorem 3.4 | Finite and countable kernel families and measurable real-parameter Markov semigroups and groups. The general group remark was outside the campaign. |
 | §3.5 | General composition of sufficient statistics deferred. |

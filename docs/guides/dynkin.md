@@ -2,7 +2,7 @@
 
 E. B. Dynkin. *The Annals of Probability* **6** (1978), 705–730. [Paper](https://www.stat.cmu.edu/~cshalizi/754/2006/dynkin-on-sufficiency-and-extremes.pdf)
 
-[Paper coverage](../coverage/dynkin.md) · [Frozen declarations](../coverage/dynkin-declarations.md)
+[Interactive map](../paper-map.html?paper=dynkin) · [Paper coverage](../coverage/dynkin.md) · [Frozen declarations](../coverage/dynkin-declarations.md)
 
 ## Main results
 

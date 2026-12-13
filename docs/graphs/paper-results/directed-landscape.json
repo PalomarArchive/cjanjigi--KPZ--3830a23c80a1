@@ -1,0 +1,1619 @@
+{
+  "slug": "directed-landscape",
+  "title": "The directed landscape",
+  "authors": [
+    "Duncan Dauvergne",
+    "Janosch Ortmann",
+    "Bálint Virág"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/directed-landscape.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/directed-landscape.md",
+  "clusters": [
+    {
+      "id": "section-1",
+      "title": "Main results",
+      "members": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8"
+      ]
+    },
+    {
+      "id": "section-2",
+      "title": "Brownian melon and Airy inputs",
+      "members": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Finite last-passage paths",
+      "members": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8"
+      ]
+    },
+    {
+      "id": "section-4",
+      "title": "Melon transform",
+      "members": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5"
+      ]
+    },
+    {
+      "id": "section-5",
+      "title": "Reversal and multipaths",
+      "members": [
+        "5.1",
+        "5.2",
+        "5.3"
+      ]
+    },
+    {
+      "id": "section-6",
+      "title": "Airy last passage",
+      "members": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9"
+      ]
+    },
+    {
+      "id": "section-7",
+      "title": "Path localization",
+      "members": [
+        "7.1",
+        "7.2"
+      ]
+    },
+    {
+      "id": "section-8",
+      "title": "The Airy sheet",
+      "members": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5"
+      ]
+    },
+    {
+      "id": "section-9",
+      "title": "Sheet composition",
+      "members": [
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5"
+      ]
+    },
+    {
+      "id": "section-10",
+      "title": "Landscape law",
+      "members": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5",
+        "10.6",
+        "10.7",
+        "10.8",
+        "10.9"
+      ]
+    },
+    {
+      "id": "section-11",
+      "title": "Brownian convergence",
+      "members": [
+        "11.1",
+        "11.2"
+      ]
+    },
+    {
+      "id": "section-12",
+      "title": "Landscape geodesics",
+      "members": [
+        "12.1",
+        "12.2",
+        "12.3"
+      ]
+    },
+    {
+      "id": "section-13",
+      "title": "Geodesic convergence",
+      "members": [
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "1.1",
+      "label": "1.1",
+      "title": "",
+      "summary": "Centered and rescaled unit Brownian LPP paths have a coupled almost-sure uniform limit.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.2",
+      "label": "1.2",
+      "title": "",
+      "summary": "Defines the diagonally stationary sheet by its Airy top row and eventual rational last-passage differences.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.3",
+      "label": "1.3",
+      "title": "",
+      "summary": "The Airy sheet exists uniquely in law and couples to Brownian LPP with compact exponential error control.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.4",
+      "label": "1.4",
+      "title": "",
+      "summary": "Defines the continuous landscape by attained composition and independent scaled sheet increments.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.5",
+      "label": "1.5",
+      "title": "",
+      "summary": "Rescaled Brownian LPP fields couple to the landscape with compact exponential error control.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.6",
+      "label": "1.6",
+      "title": "",
+      "summary": "The centered landscape has log-corrected spatial $1/2$ and temporal $1/3$ moduli on compacts.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.7",
+      "label": "1.7",
+      "title": "",
+      "summary": "A fixed endpoint pair has an almost-sure unique geodesic, with a scaling law and $2/3$-scale modulus.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "1.8",
+      "label": "1.8",
+      "title": "",
+      "summary": "Rescaled LPP paths converge for every pair with a unique landscape geodesic on a common event.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "2.1",
+      "label": "2.1",
+      "title": "Airy line ensemble convergence",
+      "summary": "Rescaled Brownian melon lines converge locally uniformly in product law to the strictly ordered parabolic Airy ensemble.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. The finite rescaled melon law and bridge scaling are available. The large-rank Airy limit remains open.",
+        "links": [
+          {
+            "label": "RescaledBrownianMelon",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/RescaledBrownianMelon.lean"
+          },
+          {
+            "label": "BrownianBridgeEdgeLawTransfer",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianBridgeEdgeLawTransfer.lean"
+          },
+          {
+            "label": "BrownianCoalescedBridgeWeakLimit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianCoalescedBridgeWeakLimit.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.2",
+      "label": "2.2",
+      "title": "",
+      "summary": "Compact increments of finitely many top Airy lines are absolutely continuous to independent variance-two Brownian motions.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "2.3",
+      "label": "2.3",
+      "title": "",
+      "summary": "The stationary top marginal is GUE Tracy–Widom, with $3/2$ upper-tail and cubic lower-tail exponents.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "2.4",
+      "label": "2.4",
+      "title": "The centered top Airy line has Gaussian increment tails at square-root scale.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "2.5",
+      "label": "2.5",
+      "title": "Brownian edge tails",
+      "summary": "The finite-melon top value has uniform $3/2$-exponential tails at its centered $n^{-1/6}$ edge scale.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Two-sided Brownian bulk tails at the three-halves exponent. The Lean theorem is expressed in Brownian bulk readouts.",
+        "links": [
+          {
+            "label": "BrownianGeneralOnePointTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianGeneralOnePointTail.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.6",
+      "label": "2.6",
+      "title": "",
+      "summary": "Short, drift-centered increments of the finite-melon top line have $3/2$-exponential tails.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Drift-centered strict tail estimates on Brownian bulk increments.",
+        "links": [
+          {
+            "label": "BrownianGeneralIncrementTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianGeneralIncrementTail.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.7",
+      "label": "2.7",
+      "title": "",
+      "summary": "A uniform upper barrier for the top melon has a logarithmic correction and a stretched-exponential exceptional probability.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Brownian bulk logarithmic barrier proved. Full source comparison remains to be checked.",
+        "links": [
+          {
+            "label": "BrownianGlobalLogTimeBarrier",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianGlobalLogTimeBarrier.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.8",
+      "label": "2.8",
+      "title": "",
+      "summary": "Coordinatewise increment tails give a logarithmic modulus with a stretched-exponential random constant.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting chaining estimates. Full source comparison remains to be checked.",
+        "links": [
+          {
+            "label": "BrownianPublicLongModulusEstimates",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianPublicLongModulusEstimates.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.1",
+      "label": "3.1",
+      "title": "A maximizing path also maximizes between points along it.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.2",
+      "label": "3.2",
+      "title": "Finite metric composition",
+      "summary": "LPP composes across a level or an adjacent-level jump.",
+      "coverage": {
+        "status": "certified",
+        "scope": "Certified finite composition with both row-cut conventions.",
+        "links": [
+          {
+            "label": "LastPassageCompCommonRow",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/DL/FiniteComposition/LastPassageCompCommonRow.lean"
+          },
+          {
+            "label": "LastPassageCompAdjacentRows",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/DL/FiniteComposition/LastPassageCompAdjacentRows.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.3",
+      "label": "3.3",
+      "title": "",
+      "summary": "Subtracting or adding the interface line makes the two split costs monotone in opposite directions.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.4",
+      "label": "3.4",
+      "title": "The optimizer set is closed in jump-time coordinates.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Finite attainment and compact jump tuples available.",
+        "links": [
+          {
+            "label": "FiniteExtrema",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/FiniteExtrema.lean"
+          },
+          {
+            "label": "FiniteSimplex",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/FiniteSimplex.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3.5",
+      "label": "3.5",
+      "title": "Leftmost and rightmost maximizing paths exist.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.6",
+      "label": "3.6",
+      "title": "",
+      "summary": "Extremal maximizing paths are monotone in the endpoints and continuous from the respective sides.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.7",
+      "label": "3.7",
+      "title": "",
+      "summary": "Same-sided extremal paths with ordered endpoints agree on an interval when they meet.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "3.8",
+      "label": "3.8",
+      "title": "Ordered endpoints satisfy the LPP quadrangle inequality.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "4.1",
+      "label": "4.1",
+      "title": "Melon invariance",
+      "summary": "The reduced-word melon transform preserves joint bottom-to-top LPP values.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Finite Greene and melon invariance components. Full source comparison remains to be checked.",
+        "links": [
+          {
+            "label": "PitmanGreeneEndpoint",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/PitmanGreeneEndpoint.lean"
+          },
+          {
+            "label": "AdjacentPitmanManyRowMultipath",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/AdjacentPitmanManyRowMultipath.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.2",
+      "label": "4.2",
+      "title": "The two-line transform preserves single-path bottom-to-top LPP.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "4.3",
+      "label": "4.3",
+      "title": "Two-line preservation extends to disjoint multipaths.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Two-row multipath transform available. Full source comparison remains to be checked.",
+        "links": [
+          {
+            "label": "AdjacentPitmanTwoRowMultipath",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/AdjacentPitmanTwoRowMultipath.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.4",
+      "label": "4.4",
+      "title": "Multipath LPP splits at a level interface along ordered crossing times.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Finite disjoint-family splitting available. Full source comparison remains to be checked.",
+        "links": [
+          {
+            "label": "FiniteDisjointFamilyRowSplit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/FiniteDisjointFamilyRowSplit.lean"
+          },
+          {
+            "label": "FiniteDisjointFamilyVariationalSplit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/FiniteDisjointFamilyVariationalSplit.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4.5",
+      "label": "4.5",
+      "title": "Melonization preserves disjointness of the selected opposite extremal paths.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "5.1",
+      "label": "5.1",
+      "title": "",
+      "summary": "In ordered lines that start together, jointly maximizing paths with zero starts can occupy the top lines in order up to the earliest endpoint.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "5.2",
+      "label": "5.2",
+      "title": "",
+      "summary": "Reversing time and level indices and then melonizing preserves the indicated multipath value.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "5.3",
+      "label": "5.3",
+      "title": "",
+      "summary": "LPP to melon line $k$ is that line’s value minus a reverse-melon first-passage cost.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.1",
+      "label": "6.1",
+      "title": "",
+      "summary": "A centered melon value is $2\\sqrt{2kx}+2z_kx$ up to a summable $o(\\sqrt{k})$ error in the iterated limit.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.2",
+      "label": "6.2",
+      "title": "",
+      "summary": "At fixed $k$, the shifted melon value converges in law to Airy LPP from line $k$ to line 1.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.3",
+      "label": "6.3",
+      "title": "Airy last-passage asymptotics",
+      "summary": "Airy LPP over duration $x$ has center $2\\sqrt{2kx}$ and summable errors at a log-corrected $k^{3/7}$ scale.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.4",
+      "label": "6.4",
+      "title": "Connects adjacent lines when a grid endpoint gap is below the threshold.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.5",
+      "label": "6.5",
+      "title": "",
+      "summary": "Concatenates variance-two bridges conditioned to avoid one another within each graph component.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.6",
+      "label": "6.6",
+      "title": "",
+      "summary": "The bridge construction approximates the top $k$ Airy lines in total variation.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.7",
+      "label": "6.7",
+      "title": "",
+      "summary": "The number of vertices incident to close-gap edges in a line block has an exponential upper tail.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.8",
+      "label": "6.8",
+      "title": "",
+      "summary": "Airy lines have a Brownian-scale log modulus with failures summable over the line index.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "6.9",
+      "label": "6.9",
+      "title": "",
+      "summary": "Last passage of a sum is bounded by the sum of last passages above and by last plus first passage below.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "7.1",
+      "label": "7.1",
+      "title": "Jump localization",
+      "summary": "Scaled jump times are $-\\sqrt{k/(2x)}+o(\\sqrt{k})$ uniformly on compacts and tight at fixed $k$.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "7.2",
+      "label": "7.2",
+      "title": "Path intersection",
+      "summary": "Nearby-start melon paths to ordered endpoints intersect with probability tending to one in an iterated limit.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "8.1",
+      "label": "8.1",
+      "title": "",
+      "summary": "Defines the diagonally stationary sheet with top Airy row and eventual rational LPP differences.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "8.2",
+      "label": "8.2",
+      "title": "Uniqueness of the Airy sheet",
+      "summary": "The LPP differences fix the sheet law by ergodic averaging.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "8.3",
+      "label": "8.3",
+      "title": "Existence of the Airy sheet",
+      "summary": "The sheet exists and couples to rescaled Brownian LPP with a compact exponential error moment tending to one.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "8.4",
+      "label": "8.4",
+      "title": "Tightness of sheet approximations",
+      "summary": "Preliminary sheets are tight and coupled subsequences have the same exponential moment convergence.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting Brownian tightness and subsequential limits. Sheet correspondence remains open.",
+        "links": [
+          {
+            "label": "BrownianTemporalGridTightness",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianTemporalGridTightness.lean"
+          },
+          {
+            "label": "BrownianTemporalGridGlobalLimit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianTemporalGridGlobalLimit.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8.5",
+      "label": "8.5",
+      "title": "Airy difference identity",
+      "summary": "Coupled subsequential limits satisfy the eventual rational Airy LPP difference identity.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "9.1",
+      "label": "9.1",
+      "title": "",
+      "summary": "The sheet has reflection and corrected shift symmetries and satisfies the quadrangle inequality.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "9.2",
+      "label": "9.2",
+      "title": "Composition of Airy sheets",
+      "summary": "Independent sheets compose to the cube-sum scale, with monotone extreme optimizers.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Finite Brownian composition proved. Composition of independent Airy sheets remains open.",
+        "links": [
+          {
+            "label": "BrownianContinuumMetricComposition",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumMetricComposition.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9.3",
+      "label": "9.3",
+      "title": "",
+      "summary": "The maximizers of a two-melon sum have uniform stretched-exponential localization around the split.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting finite Brownian seam localization.",
+        "links": [
+          {
+            "label": "BrownianSliceLocalization",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianSliceLocalization.lean"
+          },
+          {
+            "label": "BrownianPublicSeamTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianPublicSeamTail.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9.4",
+      "label": "9.4",
+      "title": "",
+      "summary": "Loss in the deterministic square-root shape dominates the upper-envelope errors away from the split.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting deterministic square-root deficit estimate.",
+        "links": [
+          {
+            "label": "BrownianSliceDeficit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianSliceDeficit.lean"
+          },
+          {
+            "label": "BrownianSliceSeparation",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianSliceSeparation.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9.5",
+      "label": "9.5",
+      "title": "",
+      "summary": "Two independent parabolic Airy processes have a unique sum maximizer, with location and excess-height tails.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "10.1",
+      "label": "10.1",
+      "title": "Definition of the directed landscape",
+      "summary": "Defines the continuous random landscape with scaled sheet marginals, independent increments and simultaneous attained composition.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. A Brownian subsequential law has composition and slab independence. Airy slice identification remains open.",
+        "links": [
+          {
+            "label": "BrownianContinuumLimitMetricComposition",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumLimitMetricComposition.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.2",
+      "label": "10.2",
+      "title": "Uniqueness gives translation, flip, shear and scaling symmetries.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Spatial stationarity for subsequential laws. Full landscape symmetry statement remains open.",
+        "links": [
+          {
+            "label": "BrownianContinuumLimitSpatialStationarity",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumLimitSpatialStationarity.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.3",
+      "label": "10.3",
+      "title": "Dyadic landscape",
+      "summary": "The dyadic-time landscape exists uniquely in law.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "10.4",
+      "label": "10.4",
+      "title": "",
+      "summary": "Centered dyadic increments have temporal $1/3$-scale and spatial $1/2$-scale tails in shear-aligned coordinates.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "10.5",
+      "label": "10.5",
+      "title": "Compact moduli have logarithmic corrections and controlled random constants.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "10.6",
+      "label": "10.6",
+      "title": "The centered landscape decays uniformly at short durations on bounded sets.",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed.",
+        "links": []
+      }
+    },
+    {
+      "id": "10.7",
+      "label": "10.7",
+      "title": "A box exhaustion gives a global bound on the centered landscape.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Parabolic tail and compact supremum estimates for the subsequential law.",
+        "links": [
+          {
+            "label": "BrownianContinuumLimitParabolicTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumLimitParabolicTail.lean"
+          },
+          {
+            "label": "BrownianContinuumLimitCompactSupremum",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumLimitCompactSupremum.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.8",
+      "label": "10.8",
+      "title": "All-time metric composition",
+      "summary": "Composition extends to all endpoints and splits, with every maximizing location uniformly bounded over compact endpoint sets.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Simultaneous attained composition on a Brownian subsequential law.",
+        "links": [
+          {
+            "label": "BrownianContinuumLimitMetricComposition",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumLimitMetricComposition.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.9",
+      "label": "10.9",
+      "title": "Existence and uniqueness of the landscape",
+      "summary": "The directed landscape exists and is unique in law.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Conditional uniqueness under matching adjacent dyadic marginals. Airy-sheet identification remains open.",
+        "links": [
+          {
+            "label": "ContinuumLandscapeLawUniqueness",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/ContinuumLandscapeLawUniqueness.lean"
+          },
+          {
+            "label": "BrownianContinuumFixedSlabLimit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianContinuumFixedSlabLimit.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11.1",
+      "label": "11.1",
+      "title": "Brownian LPP convergence",
+      "summary": "Brownian LPP fields converge under a coupling with an exponential compact error moment tending to one.",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Global subsequential convergence of the interpolant. Identifying the limit and obtaining the full coupling and moment claim remain open.",
+        "links": [
+          {
+            "label": "BrownianTemporalGridGlobalLimit",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianTemporalGridGlobalLimit.lean"
+          },
+          {
+            "label": "BrownianTemporalGridContinuumUniform",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianTemporalGridContinuumUniform.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11.2",
+      "label": "11.2",
+      "title": "Grid time-increment bound",
+      "summary": "Time-grid increments of rescaled LPP have $1/6$-scale, $3/4$-exponential tails on compacts.",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Finite-grid estimates available. The formal route uses the eventual domain and strict event described in the guide.",
+        "links": [
+          {
+            "label": "BrownianPublicTimeTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianPublicTimeTail.lean"
+          },
+          {
+            "label": "BrownianPublicTwoTimeTail",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianPublicTwoTimeTail.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12.1",
+      "label": "12.1",
+      "title": "Each fixed pair has an almost-sure unique directed geodesic.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "12.2",
+      "label": "12.2",
+      "title": "",
+      "summary": "Midpoint optimizer deviations over an endpoint box have cubic-exponential tails.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "12.3",
+      "label": "12.3",
+      "title": "",
+      "summary": "The unit geodesic has a log-corrected $2/3$ modulus with a cubic-exponential random constant.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "13.1",
+      "label": "13.1",
+      "title": "",
+      "summary": "Local uniform landscape convergence implies graph convergence for geodesics with converging endpoints and a unique limiting geodesic.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "13.2",
+      "label": "13.2",
+      "title": "",
+      "summary": "Every endpoint pair in a proper landscape has leftmost and rightmost geodesics.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "13.3",
+      "label": "13.3",
+      "title": "",
+      "summary": "Approximating landscapes have uniform local upper bounds near the time diagonal.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "13.4",
+      "label": "13.4",
+      "title": "",
+      "summary": "Graph convergence of inverse-smoothed paths gives uniform convergence of the original rescaled paths.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "13.5",
+      "label": "13.5",
+      "title": "",
+      "summary": "Under a common almost-sure landscape coupling, every choice of Brownian LPP paths converges wherever the limiting geodesic is unique.",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "8.2",
+      "to": "1.3",
+      "evidence": "1.3, proof"
+    },
+    {
+      "from": "8.3",
+      "to": "1.3",
+      "evidence": "1.3, proof"
+    },
+    {
+      "from": "11.1",
+      "to": "1.5",
+      "evidence": "1.5, proof"
+    },
+    {
+      "from": "12.1",
+      "to": "1.7",
+      "evidence": "1.7, proof"
+    },
+    {
+      "from": "12.3",
+      "to": "1.7",
+      "evidence": "1.7, proof"
+    },
+    {
+      "from": "11.1",
+      "to": "1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "13.5",
+      "to": "1.8",
+      "evidence": "1.8, proof"
+    },
+    {
+      "from": "3.1",
+      "to": "3.2",
+      "evidence": "3.2, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "3.3",
+      "evidence": "3.3, proof"
+    },
+    {
+      "from": "3.4",
+      "to": "3.5",
+      "evidence": "3.5, proof"
+    },
+    {
+      "from": "3.5",
+      "to": "3.6",
+      "evidence": "3.6, proof"
+    },
+    {
+      "from": "3.1",
+      "to": "3.7",
+      "evidence": "3.7, proof"
+    },
+    {
+      "from": "3.5",
+      "to": "3.7",
+      "evidence": "3.7, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "3.7",
+      "evidence": "3.7, proof"
+    },
+    {
+      "from": "4.2",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "4.3",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "4.4",
+      "to": "4.1",
+      "evidence": "4.1, proof"
+    },
+    {
+      "from": "4.2",
+      "to": "4.3",
+      "evidence": "4.3, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "4.4",
+      "evidence": "4.4, proof"
+    },
+    {
+      "from": "3.5",
+      "to": "4.5",
+      "evidence": "4.5, proof"
+    },
+    {
+      "from": "4.1",
+      "to": "4.5",
+      "evidence": "4.5, proof"
+    },
+    {
+      "from": "4.1",
+      "to": "5.2",
+      "evidence": "5.2, proof"
+    },
+    {
+      "from": "4.1",
+      "to": "5.3",
+      "evidence": "5.3, proof"
+    },
+    {
+      "from": "5.1",
+      "to": "5.3",
+      "evidence": "5.3, proof"
+    },
+    {
+      "from": "5.2",
+      "to": "5.3",
+      "evidence": "5.3, proof"
+    },
+    {
+      "from": "6.2",
+      "to": "6.1",
+      "evidence": "6.1, proof"
+    },
+    {
+      "from": "6.3",
+      "to": "6.1",
+      "evidence": "6.1, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "6.2",
+      "evidence": "6.2, proof"
+    },
+    {
+      "from": "5.3",
+      "to": "6.2",
+      "evidence": "6.2, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.4",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.5",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.6",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.7",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.8",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.9",
+      "to": "6.3",
+      "evidence": "6.3, proof"
+    },
+    {
+      "from": "6.4",
+      "to": "6.5",
+      "evidence": "6.5, proof"
+    },
+    {
+      "from": "6.5",
+      "to": "6.6",
+      "evidence": "6.6, proof"
+    },
+    {
+      "from": "6.1",
+      "to": "7.1",
+      "evidence": "7.1, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "7.1",
+      "evidence": "7.1, proof"
+    },
+    {
+      "from": "4.1",
+      "to": "7.1",
+      "evidence": "7.1, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "7.1",
+      "evidence": "7.1, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "7.1",
+      "evidence": "7.1, proof"
+    },
+    {
+      "from": "7.1",
+      "to": "7.2",
+      "evidence": "7.2, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "7.2",
+      "evidence": "7.2, proof"
+    },
+    {
+      "from": "2.2",
+      "to": "7.2",
+      "evidence": "7.2, proof"
+    },
+    {
+      "from": "4.5",
+      "to": "7.2",
+      "evidence": "7.2, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "7.2",
+      "evidence": "7.2, proof"
+    },
+    {
+      "from": "8.1",
+      "to": "8.2",
+      "evidence": "8.2, proof"
+    },
+    {
+      "from": "8.2",
+      "to": "8.3",
+      "evidence": "8.3, proof"
+    },
+    {
+      "from": "8.4",
+      "to": "8.3",
+      "evidence": "8.3, proof"
+    },
+    {
+      "from": "8.5",
+      "to": "8.3",
+      "evidence": "8.3, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "8.4",
+      "evidence": "8.4, proof"
+    },
+    {
+      "from": "2.6",
+      "to": "8.4",
+      "evidence": "8.4, proof"
+    },
+    {
+      "from": "2.8",
+      "to": "8.4",
+      "evidence": "8.4, proof"
+    },
+    {
+      "from": "8.1",
+      "to": "8.5",
+      "evidence": "8.5, proof"
+    },
+    {
+      "from": "8.4",
+      "to": "8.5",
+      "evidence": "8.5, proof"
+    },
+    {
+      "from": "7.1",
+      "to": "8.5",
+      "evidence": "8.5, proof"
+    },
+    {
+      "from": "7.2",
+      "to": "8.5",
+      "evidence": "8.5, proof"
+    },
+    {
+      "from": "2.1",
+      "to": "8.5",
+      "evidence": "8.5, proof"
+    },
+    {
+      "from": "8.3",
+      "to": "9.1",
+      "evidence": "9.1, proof"
+    },
+    {
+      "from": "3.8",
+      "to": "9.1",
+      "evidence": "9.1, proof"
+    },
+    {
+      "from": "8.3",
+      "to": "9.2",
+      "evidence": "9.2, proof"
+    },
+    {
+      "from": "9.3",
+      "to": "9.2",
+      "evidence": "9.2, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "9.2",
+      "evidence": "9.2, proof"
+    },
+    {
+      "from": "3.6",
+      "to": "9.2",
+      "evidence": "9.2, proof"
+    },
+    {
+      "from": "9.4",
+      "to": "9.3",
+      "evidence": "9.3, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "9.3",
+      "evidence": "9.3, proof"
+    },
+    {
+      "from": "2.7",
+      "to": "9.3",
+      "evidence": "9.3, proof"
+    },
+    {
+      "from": "10.1",
+      "to": "10.3",
+      "evidence": "10.3, proof"
+    },
+    {
+      "from": "8.3",
+      "to": "10.3",
+      "evidence": "10.3, proof"
+    },
+    {
+      "from": "9.2",
+      "to": "10.3",
+      "evidence": "10.3, proof"
+    },
+    {
+      "from": "10.3",
+      "to": "10.4",
+      "evidence": "10.4, proof"
+    },
+    {
+      "from": "9.5",
+      "to": "10.4",
+      "evidence": "10.4, proof"
+    },
+    {
+      "from": "10.4",
+      "to": "10.5",
+      "evidence": "10.5, proof"
+    },
+    {
+      "from": "2.8",
+      "to": "10.5",
+      "evidence": "10.5, proof"
+    },
+    {
+      "from": "10.5",
+      "to": "10.6",
+      "evidence": "10.6, proof"
+    },
+    {
+      "from": "10.6",
+      "to": "10.7",
+      "evidence": "10.7, proof"
+    },
+    {
+      "from": "10.3",
+      "to": "10.8",
+      "evidence": "10.8, proof"
+    },
+    {
+      "from": "10.4",
+      "to": "10.8",
+      "evidence": "10.8, proof"
+    },
+    {
+      "from": "10.5",
+      "to": "10.8",
+      "evidence": "10.8, proof"
+    },
+    {
+      "from": "10.7",
+      "to": "10.8",
+      "evidence": "10.8, proof"
+    },
+    {
+      "from": "10.1",
+      "to": "10.9",
+      "evidence": "10.9, proof"
+    },
+    {
+      "from": "10.3",
+      "to": "10.9",
+      "evidence": "10.9, proof"
+    },
+    {
+      "from": "10.8",
+      "to": "10.9",
+      "evidence": "10.9, proof"
+    },
+    {
+      "from": "8.3",
+      "to": "11.1",
+      "evidence": "11.1, proof"
+    },
+    {
+      "from": "9.3",
+      "to": "11.1",
+      "evidence": "11.1, proof"
+    },
+    {
+      "from": "10.9",
+      "to": "11.1",
+      "evidence": "11.1, proof"
+    },
+    {
+      "from": "11.2",
+      "to": "11.1",
+      "evidence": "11.1, proof"
+    },
+    {
+      "from": "2.5",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "2.6",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "2.7",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "2.8",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "9.3",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "3.2",
+      "to": "11.2",
+      "evidence": "11.2, proof"
+    },
+    {
+      "from": "9.5",
+      "to": "12.1",
+      "evidence": "12.1, proof"
+    },
+    {
+      "from": "12.2",
+      "to": "12.1",
+      "evidence": "12.1, proof"
+    },
+    {
+      "from": "12.2",
+      "to": "12.3",
+      "evidence": "12.3, proof"
+    },
+    {
+      "from": "13.2",
+      "to": "13.1",
+      "evidence": "13.1, proof"
+    },
+    {
+      "from": "13.3",
+      "to": "13.1",
+      "evidence": "13.1, proof"
+    },
+    {
+      "from": "11.1",
+      "to": "13.5",
+      "evidence": "13.5, proof"
+    },
+    {
+      "from": "13.1",
+      "to": "13.5",
+      "evidence": "13.5, proof"
+    },
+    {
+      "from": "13.4",
+      "to": "13.5",
+      "evidence": "13.5, proof"
+    }
+  ]
+}

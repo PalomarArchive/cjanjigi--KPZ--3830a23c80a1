@@ -16,7 +16,7 @@ This repository shares an AI-assisted Lean 4 development snapshot for researcher
 | [Sufficient statistics and extreme points](docs/guides/dynkin.md)<br>E. B. Dynkin | H-sufficient decomposition, extremal Gibbs states, and stationary Markov decomposition in discrete and regular real-time settings. |
 | [Viscous shock fluctuations in KPZ](docs/guides/kpz-shocks.md)<br>Alexander Dunlap and Evan Sorensen | Source coverage and dependency plan. The Lean snapshot supplies prerequisite results from the other papers. |
 
-[Coverage key and validation](docs/status.md) · [Notation](docs/notation.md) · [Paper dependencies](docs/dependencies.md) · [Continuation guide](docs/continuation.md) · [Unfinished frozen statements](docs/open-statements.md)
+[Coverage key and validation](docs/status.md) · [Notation](docs/notation.md) · [Interactive maps and coverage tables](docs/graphs/README.md) · [Paper dependencies](docs/dependencies.md) · [Continuation guide](docs/continuation.md) · [Unfinished frozen statements](docs/open-statements.md)
 
 ## Build and inspect
 
