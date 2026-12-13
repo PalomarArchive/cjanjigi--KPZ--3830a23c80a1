@@ -1,0 +1,40 @@
+-- FROZEN_ANCHOR_PREFIX_BEGIN
+module
+
+public import KPZHorizon.Frozen.SemiDiscrete.ExpProfile
+public import KPZHorizon.Frozen.SemiDiscrete.IsNormalizedSdBoundary
+public import KPZHorizon.Frozen.SemiDiscrete.SdQueueInputs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.Probability.IdentDistrib
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Topology.Instances.Rat
+public import Mathlib.Topology.Order.Cadlag
+public import PathLaws.Frozen.KH.Queues.IsDIterate
+public import PathLaws.Frozen.KH.Queues.PinnedPath
+public import PathLaws.Frozen.KH.Queues.PinnedPathCoeFun
+public import PathLaws.Frozen.KH.Queues.PositiveTemperature
+public import PathLaws.Frozen.KH.SemiDiscreteKernel.Environment
+import KPZHorizon.SemiDiscrete
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory Filter Topology PathLaws PathLaws.Queues PathLaws.Polymer.SemiDiscrete
+universe u
+
+namespace KPZHorizon
+
+theorem normalized_sd_boundary_queue_iterate (β : PositiveTemperature)
+    (B : ℤ → PinnedPath) (n : ℕ) (Y η : PinnedPath)
+    (hη : is_d_iterate β (n + 1) (sdQueueInputs B n Y) η) :
+    is_normalized_sd_boundary β (fun j => (B j).1) (n : ℤ)
+      (expProfile β Y.1) (expProfile β η.1) :=
+-- FROZEN_ANCHOR_PROOF_BEGIN
+by exact KPZHorizon.normalized_sd_boundary_queue_iterate_provider β B n Y η hη
+-- FROZEN_ANCHOR_PROOF_END
+-- FROZEN_ANCHOR_SUFFIX_BEGIN
+
+end KPZHorizon
+
+end
+-- FROZEN_ANCHOR_SUFFIX_END

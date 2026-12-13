@@ -1,0 +1,12 @@
+# Source checks for the remaining DOV proofs
+
+Numbering refers to [*The directed landscape*, arXiv:1812.00309v7](https://arxiv.org/abs/1812.00309v7). These notes record points to verify during continuation. They include proof obligations that remain open.
+
+| Location | What to check |
+| --- | --- |
+| §§2–5, finite paths and multipaths | For a prescribed initial level, the path at its left endpoint must lie at or below that level. Allow zero-duration residual intervals, which contribute zero to the weak-simplex length. Use valid adjacent levels for the two-interface splits, with only one split at an extreme level. Keep the gaps in Lemma 5.1 inside a joint infimum. |
+| Proposition 2.6 and §8 preliminary sheet | When the earlier value is written first in a temporal increment, add the deterministic drift correction. When constructing the preliminary sheet with the paper's scaling, the spatial centering term is $2(y-x)n^{1/6}$. Extend finite fields continuously outside their feasible half-plane when placing them in the full continuous function space. Each fixed compact must eventually be in the feasible region. |
+| Theorems 6.3 and 6.8 | The reverse-melon application uses a two-sided error estimate in Theorem 6.3. In the bridge-block proof, make the modulus estimate quantitative and sum the probabilities after taking the maximum over the first $k$ lines. An eventual modulus for each fixed line does not give that control. |
+| Lemma 7.1 | Use the physical coordinate $1+2n^{-1/3}Z$ for the scaled jump time $Z$. With left endpoint $x$, the lower admissible scaled endpoint is $x-\tfrac12 n^{1/3}$. Use a mesh containing the interval endpoints and enforce the tolerance in the normalized variable $-z\sqrt{x/k}$. |
+| Lemmas 8.4 and 9.4 | A $3/2$-exponential increment bound gives logarithmic power $2/3$ in the resulting modulus. For seam localization, compare logarithmic terms directly to the exact square-root shape deficit, as in the [finite-slice notes](finite-slice.md). |
+| Lemma 11.2 and Theorem 11.1 | Work for all sufficiently large grid sizes on a given compact and use strict tail events at zero displacement. The short and long pieces of a shared-row cut use a common Brownian row. Transfer localization to disjoint adjacent blocks via the greatest cut and keep the extra-row correction. When replacing temporal flooring by interpolation, account for the $O(n^{-1/3})$ centering correction and track compact error integrability if proving the coupling in Theorem 11.1. |

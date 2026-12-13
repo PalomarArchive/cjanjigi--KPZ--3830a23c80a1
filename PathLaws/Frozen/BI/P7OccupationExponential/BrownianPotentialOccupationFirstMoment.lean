@@ -1,0 +1,32 @@
+-- FROZEN_ANCHOR_PREFIX_BEGIN
+module
+
+public import PathLaws.Brownian.OccupationExponential.Basic
+
+@[expose] public section
+
+open MeasureTheory ProbabilityTheory Set
+open scoped NNReal ENNReal
+
+namespace PathLaws
+
+theorem brownian_potentialOccupation_first_moment {Ω : Type*} {mΩ : MeasurableSpace Ω} {T : ℝ≥0} {P : Measure Ω} {ℱ : Filtration ℝ≥0 mΩ} {B : Iic T → Ω → EuclideanSpace ℝ (Fin 1)}
+    (hB : IsBrownianVectorOn ℱ
+      ((2 : ℝ) • (1 : Matrix (Fin 1) (Fin 1) ℝ)) T B P)
+    (V : ℝ → ℝ≥0) (hV : Measurable V)
+    (hmass : (∫⁻ y : ℝ, (V y : ℝ≥0∞)) = 1) (d : ℝ) :
+    (∫⁻ ω, potentialOccupation V (fun u => d + B u ω 0) ∂P) ≤
+        ENNReal.ofReal (Real.sqrt ((T : ℝ) / Real.pi)) ∧
+      (∀ᵐ ω ∂P,
+        Integrable (fun u => (V (d + B u ω 0) : ℝ))
+          (occupationTimeMeasure T) ∧
+        potentialOccupation V (fun u => d + B u ω 0) ≠ ⊤) :=
+-- FROZEN_ANCHOR_PROOF_BEGIN
+by exact PathLaws.brownian_potentialOccupation_first_moment_provider hB V hV hmass d
+-- FROZEN_ANCHOR_PROOF_END
+-- FROZEN_ANCHOR_SUFFIX_BEGIN
+
+end PathLaws
+
+end
+-- FROZEN_ANCHOR_SUFFIX_END
