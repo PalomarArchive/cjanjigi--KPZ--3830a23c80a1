@@ -1,6 +1,6 @@
 # Dependence map for Integration by parts and invariant measure for KPZ
 
-[Formalization guide](../../guides/brownian-invariance.md) · [Coverage table](../../coverage/brownian-invariance.md) · [Interactive map](../../paper-map.html?paper=brownian-invariance)
+[Formalization guide](../../guides/brownian-invariance.md) · [Coverage table](../../coverage/brownian-invariance.md) · [Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=brownian-invariance)
 
 An arrow means that a result in the first section is used in the second. The result lists give the selected source dependencies behind the diagram.
 

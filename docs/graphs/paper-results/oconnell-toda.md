@@ -1,6 +1,6 @@
 # Dependence map for Directed polymers and the quantum Toda lattice
 
-[Formalization guide](../../guides/oconnell-toda.md) · [Coverage table](../../coverage/oconnell-toda.md) · [Interactive map](../../paper-map.html?paper=oconnell-toda)
+[Formalization guide](../../guides/oconnell-toda.md) · [Coverage table](../../coverage/oconnell-toda.md) · [Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=oconnell-toda)
 
 An arrow means that a result in the first section is used in the second. The result lists give the selected source dependencies behind the diagram.
 

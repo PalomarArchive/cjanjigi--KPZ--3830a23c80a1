@@ -2,7 +2,7 @@
 
 Christopher Janjigian, Firas Rassoul-Agha, and Timo Seppäläinen. The formalization follows the **12 May 2026 resubmission**, identified by `MAMS-Resubmission-26May12.tex`. The earlier public preprint has different theorem numbering and statements. [Public preprint](https://arxiv.org/abs/2211.06779)
 
-[Interactive map](../paper-map.html?paper=kpz-ergodicity) · [Static dependence map](../graphs/paper-results/kpz-ergodicity.md) · [Paper coverage](../coverage/kpz-ergodicity.md) · [Frozen declarations](../coverage/kpz-ergodicity-declarations.md) · [Unfinished proofs](../open-statements.md#kpzergodicity) · [Notation](../notation.md)
+[Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=kpz-ergodicity) · [Static dependence map](../graphs/paper-results/kpz-ergodicity.md) · [Paper coverage](../coverage/kpz-ergodicity.md) · [Frozen declarations](../coverage/kpz-ergodicity-declarations.md) · [Unfinished proofs](../open-statements.md#kpzergodicity) · [Notation](../notation.md)
 
 ## Main results and scope
 

@@ -1,6 +1,6 @@
 # Dependence map for Sufficient statistics and extreme points
 
-[Formalization guide](../../guides/dynkin.md) · [Coverage table](../../coverage/dynkin.md) · [Interactive map](../../paper-map.html?paper=dynkin)
+[Formalization guide](../../guides/dynkin.md) · [Coverage table](../../coverage/dynkin.md) · [Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=dynkin)
 
 An arrow means that a result in the first section is used in the second. The result lists give the selected source dependencies behind the diagram.
 

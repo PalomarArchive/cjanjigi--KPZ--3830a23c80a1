@@ -2,7 +2,7 @@
 
 Alexander Dunlap and Evan Sorensen. [arXiv:2406.06502v3](https://arxiv.org/abs/2406.06502v3)
 
-[Interactive map](../paper-map.html?paper=kpz-shocks) · [Static dependence map](../graphs/paper-results/kpz-shocks.md) · [Paper coverage](../coverage/kpz-shocks.md) · [Notation](../notation.md)
+[Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=kpz-shocks) · [Static dependence map](../graphs/paper-results/kpz-shocks.md) · [Paper coverage](../coverage/kpz-shocks.md) · [Notation](../notation.md)
 
 The campaign mapped the paper's results and dependencies and paused before a dedicated Lean implementation. The snapshot includes several prerequisites through the companion formalizations.
 

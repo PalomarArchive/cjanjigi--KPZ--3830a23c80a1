@@ -1,6 +1,6 @@
 # Dependence map for Viscous shock fluctuations in KPZ
 
-[Formalization guide](../../guides/kpz-shocks.md) · [Coverage table](../../coverage/kpz-shocks.md) · [Interactive map](../../paper-map.html?paper=kpz-shocks)
+[Formalization guide](../../guides/kpz-shocks.md) · [Coverage table](../../coverage/kpz-shocks.md) · [Interactive map](https://cjanjigi.github.io/KPZ/docs/?paper=kpz-shocks)
 
 An arrow means that a result in the first section is used in the second. The result lists give the selected source dependencies behind the diagram.
 
