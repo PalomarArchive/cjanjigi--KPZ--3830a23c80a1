@@ -2,7 +2,7 @@
 
 Sean Groathouse, Firas Rassoul-Agha, Timo Seppäläinen, and Evan Sorensen. *Probability Theory and Related Fields* (2025). [Published paper](https://doi.org/10.1007/s00440-025-01362-z) · [Numbering version](https://arxiv.org/abs/2309.17276v3)
 
-[Interactive map](../paper-map.html?paper=kpz-horizon) · [Paper coverage](../coverage/kpz-horizon.md) · [Frozen declarations](../coverage/kpz-horizon-declarations.md) · [Notation](../notation.md)
+[Interactive map](../paper-map.html?paper=kpz-horizon) · [Static dependence map](../graphs/paper-results/kpz-horizon.md) · [Paper coverage](../coverage/kpz-horizon.md) · [Frozen declarations](../coverage/kpz-horizon-declarations.md) · [Notation](../notation.md)
 
 ## Main results and scope
 

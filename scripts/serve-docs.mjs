@@ -30,7 +30,7 @@ const server = http.createServer(async (request, response) => {
     response.writeHead(400).end('Invalid path');
     return;
   }
-  if (pathname === '/') pathname = '/paper-map.html';
+  if (pathname === '/') pathname = '/index.html';
   const requestedFile = path.resolve(docsRoot, '.' + pathname);
   const contentType = contentTypes.get(path.extname(requestedFile));
   if (!withinDocs(requestedFile) || !contentType) {

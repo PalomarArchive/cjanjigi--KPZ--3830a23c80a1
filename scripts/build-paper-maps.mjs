@@ -129,6 +129,62 @@ function statusFor(slug, label, number, scope, links) {
   return 'not_assessed';
 }
 
+
+const statusLabels = {
+  certified: 'Certified',
+  restricted: 'Restricted',
+  supporting: 'Supporting Lean',
+  unfinished: 'Unfinished',
+  not_assessed: 'Not assessed',
+  not_in_release: 'Not in this snapshot',
+};
+const tableText = value => value.replaceAll('|', '&#124;').replaceAll('\n', ' ');
+const diagramText = value => value.replaceAll('"', '&quot;');
+
+function staticMap(data, guide, coverage) {
+  const { slug, title, clusters, edges, results } = data;
+  const groupIndex = new Map(clusters.flatMap((group, index) => group.members.map(id => [id, index])));
+  const resultIndex = new Map(results.map(result => [result.id, result]));
+  const sectionArrows = new Set(edges.map(({ from, to }) => {
+    const source = groupIndex.get(from);
+    const target = groupIndex.get(to);
+    return source === target ? null : `S${source} --> S${target}`;
+  }).filter(Boolean));
+  const resultLink = id => `[${resultIndex.get(id).label}](#result-${id})`;
+  const lines = [
+    `# Dependence map for ${title}`, '',
+    `[Formalization guide](../../${guide}) · [Coverage table](../../${coverage}) · [Interactive map](../../paper-map.html?paper=${slug})`, '',
+    'An arrow means that a result in the first section is used in the second. The result lists give the selected source dependencies behind the diagram.', '',
+    '```mermaid', 'flowchart LR',
+    ...clusters.map((group, index) => `    S${index}["${diagramText(group.title)}"]`),
+    ...[...sectionArrows].map(arrow => `    ${arrow}`),
+    '```', '',
+  ];
+  for (const group of clusters) {
+    lines.push('## ' + group.title, '',
+      '| Result | Lean coverage | Uses |',
+      '| --- | --- | --- |');
+    for (const id of group.members) {
+      const result = resultIndex.get(id);
+      const { label, title, coverage } = result;
+      const parents = edges.filter(edge => edge.to === id).map(edge => resultLink(edge.from));
+      const links = coverage.links.map(({ label, url }) => `[${tableText(label)}](${url})`);
+      const resultCell = title ? `${label} · ${title}` : label;
+      const statusCell = [statusLabels[coverage.status], ...links].join('<br>');
+      lines.push(`| <a name="result-${id}"></a>${tableText(resultCell)} | ${statusCell} | ${parents.join(', ') || '—'} |`);
+    }
+    lines.push('');
+  }
+  return lines.join('\n');
+}
+
+async function writeMap(relativePath, content) {
+  const output = new URL(relativePath, docs);
+  if (process.argv.includes('--check')) {
+    if (await readFile(output, 'utf8') !== content) throw new Error(`Regenerate ${relativePath}`);
+  } else await writeFile(output, content);
+}
+
 for (const [slug, config] of Object.entries(papers)) {
   const coverage = `coverage/${slug}.md`;
   const guide = slug === 'directed-landscape' ? `${slug}.md` : `guides/${slug}.md`;
@@ -178,10 +234,8 @@ for (const [slug, config] of Object.entries(papers)) {
     guide: `${repo}/blob/main/docs/${guide}`, coverage: `${repo}/blob/main/docs/${coverage}`,
     clusters: [...clusters.values()], results, edges,
   };
-  const output = new URL(`graphs/paper-results/${slug}.json`, docs);
-  const json = JSON.stringify(data, null, 2) + '\n';
-  if (process.argv.includes('--check')) {
-    if (await readFile(output, 'utf8') !== json) throw new Error(`${slug}: regenerate the map`);
-  } else await writeFile(output, json);
+  const output = `graphs/paper-results/${slug}`;
+  await writeMap(`${output}.json`, JSON.stringify(data, null, 2) + '\n');
+  await writeMap(`${output}.md`, staticMap(data, guide, coverage));
   console.log(`${slug}: ${results.length} results, ${edges.length} dependencies`);
 }

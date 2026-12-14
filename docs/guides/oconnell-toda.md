@@ -2,7 +2,7 @@
 
 Neil O’Connell. *The Annals of Probability* **40** (2012), 437–458. [Published paper](https://doi.org/10.1214/10-AOP632)
 
-[Interactive map](../paper-map.html?paper=oconnell-toda) · [Paper coverage](../coverage/oconnell-toda.md)
+[Interactive map](../paper-map.html?paper=oconnell-toda) · [Static dependence map](../graphs/paper-results/oconnell-toda.md) · [Paper coverage](../coverage/oconnell-toda.md)
 
 ## The zero-drift Markov theorem
 
