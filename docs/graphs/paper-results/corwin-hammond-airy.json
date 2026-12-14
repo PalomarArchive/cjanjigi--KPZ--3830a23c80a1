@@ -1,0 +1,124 @@
+{
+  "slug": "corwin-hammond-airy",
+  "title": "Brownian Gibbs property for Airy line ensembles",
+  "authors": [
+    "Ivan Corwin",
+    "Alan Hammond"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/corwin-hammond-airy.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/corwin-hammond-airy.md",
+  "clusters": [
+    {
+      "id": "section-2",
+      "title": "Brownian Gibbs and Dyson bridge setup",
+      "members": [
+        "definition-2.13"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Airy ensemble construction",
+      "members": [
+        "theorem-3.1",
+        "proposition-3.6",
+        "proposition-3.7",
+        "theorem-3.8"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "definition-2.13",
+      "label": "Definition 2.13",
+      "title": "Finite Dyson bridge ensemble and edge scaling",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting Lean. Normalized ordered bridge laws, fixed-rank weak convergence as equally spaced endpoints coalesce, and the bridge-to-motion scaling adapter.",
+        "links": [
+          {
+            "label": "Ordered bridge law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianOrderedBridgeLaw.lean"
+          },
+          {
+            "label": "Coalescence",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianCoalescedBridgeWeakLimit.lean"
+          },
+          {
+            "label": "Scaling",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/LastPassage/BrownianBridgeEdgeLawTransfer.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-3.1",
+      "label": "Theorem 3.1",
+      "title": "Airy edge limit and Brownian Gibbs property",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot. The finite-rank endpoint-spacing limit and the large-rank edge limit are distinct proof obligations.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-3.6",
+      "label": "Proposition 3.6",
+      "title": "Weak convergence and nonintersection of the limiting ensemble",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-3.7",
+      "label": "Proposition 3.7",
+      "title": "Brownian Gibbs property of the limiting ensemble",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "theorem-3.8",
+      "label": "Theorem 3.8",
+      "title": "General limiting line ensemble construction",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed as a standalone source correspondence.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "proposition-3.6",
+      "to": "proposition-3.7",
+      "evidence": "3.7, proof"
+    },
+    {
+      "from": "proposition-3.6",
+      "to": "theorem-3.8",
+      "evidence": "3.8, proof"
+    },
+    {
+      "from": "proposition-3.7",
+      "to": "theorem-3.8",
+      "evidence": "3.8, proof"
+    },
+    {
+      "from": "definition-2.13",
+      "to": "theorem-3.1",
+      "evidence": "3.1, proof"
+    },
+    {
+      "from": "theorem-3.8",
+      "to": "theorem-3.1",
+      "evidence": "3.1, proof"
+    }
+  ]
+}

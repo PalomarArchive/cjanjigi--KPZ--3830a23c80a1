@@ -1,0 +1,100 @@
+{
+  "slug": "corwin-hammond-kpz",
+  "title": "KPZ line ensemble",
+  "authors": [
+    "Ivan Corwin",
+    "Alan Hammond"
+  ],
+  "notes": [
+    "Lean snapshot 83ea996. The graph shows selected proof dependencies. The linked coverage table records the scope of each result."
+  ],
+  "guide": "https://github.com/cjanjigi/KPZ/blob/main/docs/guides/corwin-hammond-kpz.md",
+  "coverage": "https://github.com/cjanjigi/KPZ/blob/main/docs/coverage/corwin-hammond-kpz.md",
+  "clusters": [
+    {
+      "id": "section-2",
+      "title": "KPZ line ensemble",
+      "members": [
+        "theorem-2.15"
+      ]
+    },
+    {
+      "id": "section-3",
+      "title": "Semi-discrete approximation",
+      "members": [
+        "proposition-3.2",
+        "proposition-3.4",
+        "proposition-3.7"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-2.15",
+      "label": "Theorem 2.15",
+      "title": "Infinite KPZ line ensemble and Gibbs property",
+      "coverage": {
+        "status": "not_in_release",
+        "scope": "Not in this snapshot.",
+        "links": []
+      }
+    },
+    {
+      "id": "proposition-3.2",
+      "label": "Proposition 3.2",
+      "title": "Finite Toda diffusion input",
+      "coverage": {
+        "status": "supporting",
+        "scope": "Supporting Lean. All-finite-rank zero-drift Markov theorem and Whittaker generator. See  for the precise scope.",
+        "links": [
+          {
+            "label": "Markov theorem",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KM/OCYEnsemble/OcyTodaMarkov.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.4",
+      "label": "Proposition 3.4",
+      "title": "Finite-ensemble exponential Brownian Gibbs resampling",
+      "coverage": {
+        "status": "restricted",
+        "scope": "Restricted. Fixed compact interval at positive times and first-curve resampling of the zero-drift ensemble. Arbitrary blocks of lines remain open.",
+        "links": [
+          {
+            "label": "Conditional Gibbs law",
+            "url": "https://github.com/cjanjigi/KPZ/blob/83ea99685e3882836ca01efc9af37edb7784da4f/PathLaws/Frozen/KM/OCYGibbs/OcyTopCurveGibbs.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.7",
+      "label": "Proposition 3.7",
+      "title": "Top-curve convergence to the narrow-wedge solution",
+      "coverage": {
+        "status": "not_assessed",
+        "scope": "Not assessed as a standalone source correspondence. See the  for semi-discrete-to-SHE inputs.",
+        "links": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "proposition-3.2",
+      "to": "proposition-3.4",
+      "evidence": "3.4, proof"
+    },
+    {
+      "from": "proposition-3.4",
+      "to": "theorem-2.15",
+      "evidence": "2.15, proof"
+    },
+    {
+      "from": "proposition-3.7",
+      "to": "theorem-2.15",
+      "evidence": "2.15, proof"
+    }
+  ]
+}

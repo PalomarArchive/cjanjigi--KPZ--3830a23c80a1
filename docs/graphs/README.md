@@ -11,6 +11,8 @@ Select a result to see its Lean status, links to the declarations where availabl
 | Integration by parts and invariant measure for KPZ | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=brownian-invariance) | [Dependence map](paper-results/brownian-invariance.md) | [Coverage](../coverage/brownian-invariance.md) |
 | Sufficient statistics and extreme points | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=dynkin) | [Dependence map](paper-results/dynkin.md) | [Coverage](../coverage/dynkin.md) |
 | Directed polymers and the quantum Toda lattice | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=oconnell-toda) | [Dependence map](paper-results/oconnell-toda.md) | [Coverage](../coverage/oconnell-toda.md) |
+| Brownian Gibbs property for Airy line ensembles | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=corwin-hammond-airy) | [Dependence map](paper-results/corwin-hammond-airy.md) | [Coverage](../coverage/corwin-hammond-airy.md) |
+| KPZ line ensemble | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=corwin-hammond-kpz) | [Dependence map](paper-results/corwin-hammond-kpz.md) | [Coverage](../coverage/corwin-hammond-kpz.md) |
 | Viscous shock fluctuations in KPZ | [Open](https://cjanjigi.github.io/KPZ/docs/?paper=kpz-shocks) | [Dependence map](paper-results/kpz-shocks.md) | [Coverage](../coverage/kpz-shocks.md) |
 
 The interactive maps open on GitHub Pages. GitHub renders the static dependence maps and coverage tables directly. To preview the viewer from a clone, run:

@@ -88,6 +88,20 @@ const papers = {
       'Theorem 9.1': ['Theorem 5.1'], 'Theorem 12.1 and §12.2': ['Theorem 9.1', 'Lemma 6.1 and its corollary'],
     },
   },
+  'corwin-hammond-airy': {
+    title: 'Brownian Gibbs property for Airy line ensembles',
+    authors: ['Ivan Corwin', 'Alan Hammond'],
+    columns: ['label', 'topic', 'scope', 'links'],
+    sections: ['Introduction', 'Brownian Gibbs and Dyson bridge setup', 'Airy ensemble construction'],
+    dependencies: {'3.7': '3.6', '3.8': '3.6 3.7', '3.1': '2.13 3.8'},
+  },
+  'corwin-hammond-kpz': {
+    title: 'KPZ line ensemble',
+    authors: ['Ivan Corwin', 'Alan Hammond'],
+    columns: ['label', 'topic', 'scope', 'links'],
+    sections: ['Introduction', 'KPZ line ensemble', 'Semi-discrete approximation'],
+    dependencies: {'3.4': '3.2', '2.15': '3.4 3.7'},
+  },
   'oconnell-toda': {
     title: 'Directed polymers and the quantum Toda lattice',
     authors: ['Neil O’Connell'],
