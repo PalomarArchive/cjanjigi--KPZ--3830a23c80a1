@@ -88,6 +88,18 @@ const papers = {
       'Theorem 9.1': ['Theorem 5.1'], 'Theorem 12.1 and §12.2': ['Theorem 9.1', 'Lemma 6.1 and its corollary'],
     },
   },
+  'oconnell-toda': {
+    title: 'Directed polymers and the quantum Toda lattice',
+    authors: ['Neil O’Connell'],
+    columns: ['label', 'topic', 'scope', 'links'],
+    sections: ['Introduction', 'Whittaker functions', 'Diffusion and path transform', 'Partition function', 'Matsumoto–Yor theorem', 'Zero-temperature limit', 'Intertwining', 'Entrance law'],
+    dependencies: {
+      'Theorem 3.1(1)': ['§2', '§3, path transform', '§8'],
+      '§8': ['§7'],
+      'Corollary 4.1': ['Theorem 3.1(1)', 'Theorem 3.1(4)', '§4, first-coordinate identity'],
+      'Corollary 4.2': ['Corollary 4.1'],
+    },
+  },
   'kpz-shocks': {
     title: 'Viscous shock fluctuations in KPZ',
     authors: ['Alexander Dunlap', 'Evan Sorensen'],
@@ -130,7 +142,7 @@ for (const [slug, config] of Object.entries(papers)) {
     if (cells.length !== config.columns.length) throw new Error(`${slug}: wrong table width in ${row}`);
     const { label, topic = '', scope, links = '' } = Object.fromEntries(config.columns.map((key, index) => [key, cells[index]]));
     const number = label.match(/(?:[A-Z]|\d+)\.\d+/)?.[0] || '';
-    const group = /^Problem /.test(label) ? '4' : number.split('.')[0] || 'other';
+    const group = /^Problem /.test(label) ? '4' : number.split('.')[0] || (slug === 'oconnell-toda' && label.match(/^§(\d+)/)?.[1]) || 'other';
     const id = label.toLowerCase().replaceAll(/[^a-z0-9.]+/g, '-').replace(/^-+|-+$/g, '');
     if (!id || seenIds.has(id)) throw new Error(`${slug}: duplicate label ${label}`);
     seenIds.add(id);

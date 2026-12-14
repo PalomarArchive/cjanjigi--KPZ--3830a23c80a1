@@ -10,6 +10,7 @@ Select a result to see its Lean status, links to the declarations where availabl
 | Jointly invariant measures for the Kardar–Parisi–Zhang equation | [Open](../paper-map.html?paper=kpz-horizon) | [Coverage](../coverage/kpz-horizon.md) |
 | Integration by parts and invariant measure for KPZ | [Open](../paper-map.html?paper=brownian-invariance) | [Coverage](../coverage/brownian-invariance.md) |
 | Sufficient statistics and extreme points | [Open](../paper-map.html?paper=dynkin) | [Coverage](../coverage/dynkin.md) |
+| Directed polymers and the quantum Toda lattice | [Open](../paper-map.html?paper=oconnell-toda) | [Coverage](../coverage/oconnell-toda.md) |
 | Viscous shock fluctuations in KPZ | [Open](../paper-map.html?paper=kpz-shocks) | [Coverage](../coverage/kpz-shocks.md) |
 
 The HTML viewer runs on a static web server. GitHub's file view shows the viewer source and renders the Markdown coverage tables directly. To preview the viewer from a clone, run:
